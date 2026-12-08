@@ -1,0 +1,664 @@
+{
+  "repository": "winderflow/example-text",
+  "date": "2026-12-09",
+  "phase": 3,
+  "base_cleanup_commit": "0ca303ca5f12c5686c1dca7a76a5921beca89594",
+  "decisions": [
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_examples/compartment_overlapping.svg",
+      "sha256": "95a2de8f2de6e9449f50d8be6d1baed1a576ac7ff16c18d9a5d56bf1d1df4f47",
+      "decision": "delete",
+      "previous_review_id": "A",
+      "reason": "User explicitly approved deletion."
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/labeledCloneMarker.svg",
+      "sha256": "3c2bc112a71f553fef7baa42ef345135826cb4f8cd81d616b4275d18aeb9adfc",
+      "decision": "delete",
+      "previous_review_id": "B",
+      "reason": "User explicitly approved deletion."
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/layout-orientation.svg",
+      "sha256": "53a8585cb4996ec6c16ce813454dcc87e9f7c357cf711acd6db8d9075c3f8af2",
+      "decision": "delete",
+      "previous_review_id": "C",
+      "reason": "User explicitly approved deletion."
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/stateVariable.svg",
+      "sha256": "ab326b80f7d002dcef2e5fecf7f59ba08dc2b8f2c7c590621b6fb49ed98bcf6e",
+      "decision": "delete",
+      "previous_review_id": "D",
+      "reason": "User explicitly approved deletion."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/InteractionNodes/association/association.svg",
+      "sha256": "ac25fc362b654ca863a14aaabfb832b9aa20420a0d4dbe9c0480aca26a55a72a",
+      "decision": "delete",
+      "sheet_index": 1,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/InteractionNodes/dissociation/dissociation.svg",
+      "sha256": "10452c757196b64c243d19e5fcf8d1fbf88621e3ffa7600d0b9b287c6b6e3fa0",
+      "decision": "delete",
+      "sheet_index": 2,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/InteractionNodes/process/process-example.svg",
+      "sha256": "723d7300fbd5154ddd1eaef83cb9178a329fcaa7ec8ac6d3878dbf637f4c4c26",
+      "decision": "keep",
+      "sheet_index": 3,
+      "reason": "Annotated reaction or composed sequence example."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/InteractionNodes/process/process.svg",
+      "sha256": "ad4c3b801ed6d40891c17fe4402797e76ce08dda6baad6c9eb6b2a6accb61af3",
+      "decision": "delete",
+      "sheet_index": 4,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/InteractionNodes/unspecified/unspecified-glyph.svg",
+      "sha256": "dedb6621f81558c1318b526823f766c0e61ec2e39a6c1a8094399295a96ead5e",
+      "decision": "delete",
+      "sheet_index": 5,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/Interactions/control/control.svg",
+      "sha256": "8e02dadfe8d05cea0dcc21c2b981a1a2840f21bb2068f53c1aba4ff1f0f364e7",
+      "decision": "delete",
+      "sheet_index": 6,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/Interactions/degradation/degradation.svg",
+      "sha256": "5166aa9b667e8c680e0660cb120a9b4cbf7394f00cb34e6c7a19189642d1b611",
+      "decision": "delete",
+      "sheet_index": 7,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/Interactions/inhibition/inhibition.svg",
+      "sha256": "1f031761ce72a721be32678b5472033b0036ebacab02a9c7dfe5737a269fdddf",
+      "decision": "delete",
+      "sheet_index": 8,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/Interactions/process/process.svg",
+      "sha256": "58764897301a16890b8c7041ad04f6db7c855f3b0dfc8591994ad233154ce9d6",
+      "decision": "delete",
+      "sheet_index": 9,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/Interactions/stimulation/stimulation.svg",
+      "sha256": "0c07e494020a6fc39e0980a7de42a90f3846f4907bd1085bb9fea2a72e6cb2c3",
+      "decision": "delete",
+      "sheet_index": 10,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/MolecularSpecies/complex/complex-sbgn.svg",
+      "sha256": "c92a9a33609f1f4ab6197d037a476ed759521d823fbeeed038fadd0c7074938e",
+      "decision": "delete",
+      "sheet_index": 11,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/MolecularSpecies/dsNA/dsNA.svg",
+      "sha256": "60c7d1072f8e2ddae2a452fe932798073ce2406280b9672b1186fea5e19e7a78",
+      "decision": "delete",
+      "sheet_index": 12,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/MolecularSpecies/dsNA/na-sbgn.svg",
+      "sha256": "4c86274c121100b9b7e33678e703a4f6cb20a702d742f993f85e3e66b7abb869",
+      "decision": "delete",
+      "sheet_index": 13,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/MolecularSpecies/macromolecule/macromolecule.svg",
+      "sha256": "8662ebf2496c328faf83ff7549b9badf7b4be7b357d65b4fa2eae697e5a89e11",
+      "decision": "delete",
+      "sheet_index": 14,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/MolecularSpecies/no-glyph-assigned/no-glyph-assigned.svg",
+      "sha256": "229cee4d617f1ea65a2c713e4844c5a437d4f8a2df22097000aa33b6508a8431",
+      "decision": "delete",
+      "sheet_index": 15,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/MolecularSpecies/protein/protein.svg",
+      "sha256": "f8aa35a55ac5360dac7a5b76471bf9d6dc73ffbac13059c8defc73c285abda38",
+      "decision": "delete",
+      "sheet_index": 16,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/MolecularSpecies/simple-chemical/simple-chemical-circle.svg",
+      "sha256": "3d313a800c888b43bf1de387db828b61f41cd299e230a239ac05005e6b4bf8ed",
+      "decision": "delete",
+      "sheet_index": 17,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/MolecularSpecies/simple-chemical/simple-chemical-hexagon.svg",
+      "sha256": "c87050384e1ec7f3f0e3a267027b116046ad484c5b9fe7ab85335a00b2b9d42f",
+      "decision": "delete",
+      "sheet_index": 18,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/MolecularSpecies/simple-chemical/simple-chemical-pentagon.svg",
+      "sha256": "fabb60d5862e4ca4dbb893e1c95762bf83ec914deb52bce67d893ec1cfc27921",
+      "decision": "delete",
+      "sheet_index": 19,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/MolecularSpecies/simple-chemical/simple-chemical-triangle.svg",
+      "sha256": "458fcb522f51bc8db86ebcee770ff4eef73058a90997d1dc26823cf8a7f8aee1",
+      "decision": "delete",
+      "sheet_index": 20,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/MolecularSpecies/ssNA/ssNA.svg",
+      "sha256": "bd0666cb8dd34c086c48802b3de6ea5de507330bfa1a54b96111e2adc93dff3e",
+      "decision": "delete",
+      "sheet_index": 21,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/MolecularSpecies/unspecified/generic-sbgn.svg",
+      "sha256": "c930c4bcf3fd7fff1d7775f9cb5ef9126982947d3e19ef8843661c8567490f39",
+      "decision": "delete",
+      "sheet_index": 22,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/aptamer/aptamer.svg",
+      "sha256": "43224507597340ec2917de68482f25402c7ddac05286d87bbd05b61b8c74c0ad",
+      "decision": "delete",
+      "sheet_index": 23,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/assembly-scar/assembly-scar.svg",
+      "sha256": "ffb4bf3ad5365cea877dc93e2193c3583a569051accab638b985747186757765",
+      "decision": "delete",
+      "sheet_index": 24,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/blunt-restriction-site/blunt-restriction-site.svg",
+      "sha256": "d2806ca5c1e12efde1e2e4b0d0a71eb9b80d1eab7b1b349f6ed8ff375cd2fc21",
+      "decision": "delete",
+      "sheet_index": 25,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/cds/cds-arrow.svg",
+      "sha256": "b62c28c6d8b547ff0e43ee6bafdf934513d4cd0a0774d40795c98f42733b05ba",
+      "decision": "delete",
+      "sheet_index": 26,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/cds/cds.svg",
+      "sha256": "77119e1a0c63452f96d1080084bcd7ad27439545b207d0eac1ace7c5ea534f2b",
+      "decision": "delete",
+      "sheet_index": 27,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/chromosomal-locus/chromosomal-locus-example.svg",
+      "sha256": "4939c47f53eaadea20f2d7eb48ee86b0c9f904b2a1ea6b5362ef200e0e8271e3",
+      "decision": "keep",
+      "sheet_index": 28,
+      "reason": "Annotated reaction or composed sequence example."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/chromosomal-locus/chromosomal-locus-example2.svg",
+      "sha256": "a05a0e5add83125d33fd4635112ff2a27b655a697e4072b4293a4d1256f06bc4",
+      "decision": "keep",
+      "sheet_index": 29,
+      "reason": "Annotated reaction or composed sequence example."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/chromosomal-locus/chromosomal-locus.svg",
+      "sha256": "1f579b5a09564a5605048a0abcc477c42b62e7e358afdba3d1c7684ddd217bdd",
+      "decision": "delete",
+      "sheet_index": 30,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/circular-plasmid/circular-plasmid-example.svg",
+      "sha256": "7201ce7aade1350b55ff976d0af9e7979e04480f09fae28504ab7d6d1052420a",
+      "decision": "keep",
+      "sheet_index": 31,
+      "reason": "Annotated reaction or composed sequence example."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/circular-plasmid/circular-plasmid.svg",
+      "sha256": "b7cf191ddc4c641e1bddc0d4bfd7d0902995f6f5a5caab80b1f63d3f8f89c5cb",
+      "decision": "delete",
+      "sheet_index": 32,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/cleavage-site/nuclease-site.svg",
+      "sha256": "3cd5c36f0c19f5353c483a42d018262e2a73fbce217a901d9a150f996dec552c",
+      "decision": "delete",
+      "sheet_index": 33,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/cleavage-site/protease-site.svg",
+      "sha256": "7d29f248ce4be0f34f2b75556d13259ebdb21c54e68c937f4e5b9d578064b71f",
+      "decision": "delete",
+      "sheet_index": 34,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/cleavage-site/ribonuclease-site.svg",
+      "sha256": "196f084878830b9a567501c26e73838cef3fd22173c138ad388e64c80050222b",
+      "decision": "delete",
+      "sheet_index": 35,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/composite/abbreviated-composite-example.svg",
+      "sha256": "1c32d8dc24a448b8b43d8894b0b2822fd88730788e9a1a31ab243823ea8d2313",
+      "decision": "delete",
+      "sheet_index": 36,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/composite/abbreviated-composite-example2.svg",
+      "sha256": "c16f1728d6858c160d6809b5c93a41d32eba921812ea274ac970edeb20886c0c",
+      "decision": "delete",
+      "sheet_index": 37,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/composite/composite.svg",
+      "sha256": "ba2b578420f21c0a0e3d2a20cbb207334ed90ddb05396d9a4c5c0ac265b5d772",
+      "decision": "delete",
+      "sheet_index": 38,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/engineered-region/engineered-region.svg",
+      "sha256": "da347c5baec628035c5ac431be376082a829ad2c47bbbb704c7d10e16065ea94",
+      "decision": "delete",
+      "sheet_index": 39,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/inert-dna-spacer/inert-dna-spacer.svg",
+      "sha256": "cae68da41735e0225e3e84ecd44db71ff581f7b13f60ebf8780c7d4411fc180d",
+      "decision": "delete",
+      "sheet_index": 40,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/intron/intron-example.svg",
+      "sha256": "8d25851fc3e7f730f55a74f163002320c626d178e7224c10743e68e143d899b4",
+      "decision": "keep",
+      "sheet_index": 41,
+      "reason": "Annotated reaction or composed sequence example."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/intron/intron.svg",
+      "sha256": "17418700cb823b6177fb4ecdaeba37f04d91c017d2f0a25c68d89401914548fb",
+      "decision": "delete",
+      "sheet_index": 42,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/location/location-dna-no-top.svg",
+      "sha256": "2c4cb45951043c3366923c1a245e3e83554e0b2cf6ae6e7db20c87247c036879",
+      "decision": "delete",
+      "sheet_index": 43,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/location/location-dna.svg",
+      "sha256": "7c761e5e501c6f3470b36d4aa5b0937ee34baab19c442a5fba2b87f7a566c418",
+      "decision": "delete",
+      "sheet_index": 44,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/location/location-protein-no-top.svg",
+      "sha256": "99353c354dbf5b6d20fb208bfe40132b22cd53e5a5e99003b381cf57d6fcbb09",
+      "decision": "delete",
+      "sheet_index": 45,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/location/location-protein.svg",
+      "sha256": "45d8718f11921f384e230ff16361d09093ad07711c243269afa6cd0f92c55fd4",
+      "decision": "delete",
+      "sheet_index": 46,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/location/location-rna-no-top.svg",
+      "sha256": "1d16f71f13806488b91ba0e0f9acfe7d2d077afd5ab878d83c08f808b5571474",
+      "decision": "delete",
+      "sheet_index": 47,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/location/location-rna.svg",
+      "sha256": "421fe5acb9778e1726a5f7a6dd2adb6f66c7fa7353d5582637e4208878566b88",
+      "decision": "delete",
+      "sheet_index": 48,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/non-coding-rna/ncrna.svg",
+      "sha256": "2a46895540c119ffaffa88e68e5481dd26723cb8df853d282432d5ddb74b293f",
+      "decision": "delete",
+      "sheet_index": 49,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/omitted-detail/omitted-detail.svg",
+      "sha256": "fa22449d0a22dc8b0c60a5f89e7a9601ea75d5d4fc0345900b6b4ab53bbf4c2f",
+      "decision": "delete",
+      "sheet_index": 50,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/operator/operator.svg",
+      "sha256": "8737a4c8d99c1acc9da87ad1d91a33178a5a35b469be62cdbe2729c2de83f878",
+      "decision": "delete",
+      "sheet_index": 51,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/origin-of-replication/origin-of-replication.svg",
+      "sha256": "66beaadf4a2acd16bcc28b307ab9af50861ea66dbc35a1aa43d77cfe182a7723",
+      "decision": "delete",
+      "sheet_index": 52,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/origin-of-transfer/origin-of-transfer.svg",
+      "sha256": "fa2a100bdfab89489f752027a0747db7a5abd297e9370fc2a7f0702335712e7e",
+      "decision": "delete",
+      "sheet_index": 53,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/overhang/five-prime-overhang.svg",
+      "sha256": "40dfb0322281a06b29af0350e51e659d79f48b8364e633232200b67b350a789b",
+      "decision": "delete",
+      "sheet_index": 54,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/overhang/three-prime-overhang.svg",
+      "sha256": "36cf30cc81fc6237a1c658f4abad695107341e659675b1d6ecdaa934b47d7d16",
+      "decision": "delete",
+      "sheet_index": 55,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/polyA/polyA.svg",
+      "sha256": "be60b5f85f4efb6138ed4def67aad327569475163bf731c1040f12f65edfb458",
+      "decision": "delete",
+      "sheet_index": 56,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/polypeptide-region/polypeptide-2a-example.svg",
+      "sha256": "20ea4a2b8c96ef67ef6ce9154abf75476ffe1f536dfdb63fef516f6eb51ed289",
+      "decision": "keep",
+      "sheet_index": 57,
+      "reason": "Annotated reaction or composed sequence example."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/polypeptide-region/polypeptide-region-example.svg",
+      "sha256": "627b1acf08e36dcd0c58f895dc71bdd53da1f94459256a2c949890638210984f",
+      "decision": "keep",
+      "sheet_index": 58,
+      "reason": "Annotated reaction or composed sequence example."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/polypeptide-region/polypeptide-region.svg",
+      "sha256": "b7bc98c9801fe226311bedbee433ac17ebb9de4fc8399413f7bb85ccdd7f1c7e",
+      "decision": "delete",
+      "sheet_index": 59,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/primer-binding-site/primer-binding-site.svg",
+      "sha256": "3f0bf2420fc39292ec43a75a53f5a780d9ee9d97cab753dc9c6211333626c84e",
+      "decision": "delete",
+      "sheet_index": 60,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/promoter/promoter.svg",
+      "sha256": "dcc11dd42d15141aebcf36e548a86967b49785e7526be334c73afb3b026461e1",
+      "decision": "delete",
+      "sheet_index": 61,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/ribosome-entry-site/ribosome-entry-site.svg",
+      "sha256": "bd6a54d18466e4acd1066c7cc6fca1e7b76149dc4037e6fc3ea2ca268cfe37ca",
+      "decision": "delete",
+      "sheet_index": 62,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/signature/signature.svg",
+      "sha256": "98aacf35d4467ea637fd8903f5990ae09588415af97d186e19f0ba22608eb405",
+      "decision": "delete",
+      "sheet_index": 63,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/specific-recombination-site/specific-recombination-site.svg",
+      "sha256": "65e1e9f817eae4b237a51ac284ae1cd2089f72ad7be1463a329fe0aed1492aa9",
+      "decision": "delete",
+      "sheet_index": 64,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/stability-element/dna-stability-element.svg",
+      "sha256": "e6c04da35cdcb4342c201318d11884509ede7a364ffae44c7f337ae36341ad9f",
+      "decision": "delete",
+      "sheet_index": 65,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/stability-element/protein-stability-element.svg",
+      "sha256": "848f1bc9ec93c9db032cbaa23033ee499964be6fb1fe4c3b51574c8be5693438",
+      "decision": "delete",
+      "sheet_index": 66,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/stability-element/rna-stability-element.svg",
+      "sha256": "9b2413fb97f1b07bbf998649d9267d1d2319e966dce587d722e4d90c1fbc93f9",
+      "decision": "delete",
+      "sheet_index": 67,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/sticky-restriction-site/five-prime-sticky-restriction-site.svg",
+      "sha256": "e82c490e0774d69bbc373051ad725f0b904243c47a1e1566f1b99b1c942ae6d8",
+      "decision": "delete",
+      "sheet_index": 68,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/sticky-restriction-site/three-prime-sticky-restriction-site.svg",
+      "sha256": "37b89336aa919bcfbd6306ce6780be0312746a5d5e06d7f4129bd5dbb0f506fc",
+      "decision": "delete",
+      "sheet_index": 69,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/stop-site/transcription-end.svg",
+      "sha256": "64dda6d5607259ff640f3b1bc13cb0e0195a15a757b5d6a737d996eb64bcacc4",
+      "decision": "delete",
+      "sheet_index": 70,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/stop-site/translation-end.svg",
+      "sha256": "6d5de174af22a4b5b9ecfc619a9cf7ef6cd8169dd0799da6a88b73e7c7e34e6a",
+      "decision": "delete",
+      "sheet_index": 71,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/terminator/terminator.svg",
+      "sha256": "a787fe2f999b925f7107f327ac4d00fa6ca5fa1e70c28ce94c6533d54db75fc3",
+      "decision": "delete",
+      "sheet_index": 72,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/unspecified/halfround-rectangle.svg",
+      "sha256": "a91db0cf84198250dc1d54e97042ac8718bbded7fbf46668218fe772a8545223",
+      "decision": "delete",
+      "sheet_index": 73,
+      "reason": "Isolated primitive or generic notation."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/sampler/Interaction Nodes.svg",
+      "sha256": "6773a44d4aca1fd63fd98615bbb8a3286125c6b2c4a0b69632ed85aa2bfe535d",
+      "decision": "keep",
+      "sheet_index": 74,
+      "reason": "Multi-symbol reference sheet."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/sampler/Interactions.svg",
+      "sha256": "a3b778344248fa39ecbab3aaafea6e4be875e1721bbeae2abbe63acab1ca8dfc",
+      "decision": "keep",
+      "sheet_index": 75,
+      "reason": "Multi-symbol reference sheet."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/sampler/Molecular Species.svg",
+      "sha256": "46d0d7d21d178906f6bc3611e0e5126662184b0e1e03dca068f08e58b8dbfe1f",
+      "decision": "keep",
+      "sheet_index": 76,
+      "reason": "Multi-symbol reference sheet."
+    },
+    {
+      "path": "assets/biomedical/sbol-visual/sampler/Sequence Features.svg",
+      "sha256": "792b95068678e0911f55ee1219260c951f1d48e50fa028107d7e32ce7a391362",
+      "decision": "keep",
+      "sheet_index": 77,
+      "reason": "Multi-symbol reference sheet."
+    }
+  ],
+  "removed_this_stage": 70,
+  "cumulative_removed": 108,
+  "catalog_after": 24924,
+  "retained_by_source": {
+    "sbgn-scientific-diagrams": 6,
+    "sbol-visual": 11
+  },
+  "new_transparent_renders": [
+    {
+      "path": "illustrations/ratpack/dark-brown-1b.png",
+      "title": "深棕色实验大鼠侧视图",
+      "source": "https://github.com/eackermann/ratpack/blob/6173a51af3b72a2e5e12a91eff547c07c951f55f/rats/dark-brown-1b.svg",
+      "author": "Etienne Ackermann",
+      "license": "MIT",
+      "size": [
+        2400,
+        1232
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "3015a934fd40822307ddf8990f7ce4764767d230e6eb9d7005449732fa834bbb"
+    },
+    {
+      "path": "illustrations/ratpack/long-evans-1b.png",
+      "title": "Long-Evans实验大鼠侧视图",
+      "source": "https://github.com/eackermann/ratpack/blob/6173a51af3b72a2e5e12a91eff547c07c951f55f/rats/long-evans-1b.svg",
+      "author": "Etienne Ackermann",
+      "license": "MIT",
+      "size": [
+        2400,
+        1232
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "38f49ceec7ebb019130c19b1105552ffe7b6ac9edb29f6033aa711d65bb17253"
+    },
+    {
+      "path": "illustrations/ratpack/long-evans-2a.png",
+      "title": "Long-Evans大鼠取食姿态",
+      "source": "https://github.com/eackermann/ratpack/blob/6173a51af3b72a2e5e12a91eff547c07c951f55f/rats/long-evans-2a.svg",
+      "author": "Etienne Ackermann",
+      "license": "MIT",
+      "size": [
+        2400,
+        891
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "99c65c8aaf2e5068797169ae093a7e82bac04434a9859fd4be22c4c3b267a765"
+    },
+    {
+      "path": "illustrations/ratpack/long-evans-3a.png",
+      "title": "Long-Evans大鼠直立姿态",
+      "source": "https://github.com/eackermann/ratpack/blob/6173a51af3b72a2e5e12a91eff547c07c951f55f/rats/long-evans-3a.svg",
+      "author": "Etienne Ackermann",
+      "license": "MIT",
+      "size": [
+        2400,
+        1478
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "19a686fa4c02c46ef6580a9c90ffba0987515637a8bbfa2266b2ab531bfe324c"
+    }
+  ],
+  "derivative_policy": "Four PNG exports from existing Ratpack originals; excluded from original asset total.",
+  "checks": [
+    "Catalog IDs equal CSV IDs",
+    "Source selection equals retained source files",
+    "No removed ID referenced by PPT selection, render registry or slide deck"
+  ],
+  "next": [
+    "Integrate cleanup through normal authenticated git after checking current main.",
+    "Review primitive geometry in additional sources; preserve complete figures; show previews of ambiguous cases.",
+    "Expand black/white mouse and rabbit PNGs, then food equipment drawings."
+  ],
+  "published_rat_png_commit": "71985acc5f525f79e1ab5dde336a9a75faf9d2b5",
+  "cleanup_bundle_parent": "71985acc5f525f79e1ab5dde336a9a75faf9d2b5",
+  "cleanup_status": "Prepared cumulative cleanup, awaiting authenticated Git integration.",
+  "downloadable_png_count_main": 30,
+  "downloadable_png_count_after_cleanup": 31
+}
