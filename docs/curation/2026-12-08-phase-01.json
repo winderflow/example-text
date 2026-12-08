@@ -1,0 +1,68 @@
+{
+  "repository": "winderflow/example-text",
+  "branch": "main",
+  "base_commit": "83fed3c42d2d35364b2cc5cdc5af065945cc48c4",
+  "phase": 1,
+  "date": "2026-12-08",
+  "scope": "精选透明PNG入口；审查旧库的三个典型符号",
+  "existing_png": 24,
+  "added": [
+    {
+      "path": "illustrations/cnn-window.png",
+      "origin": "Original programmatic scientific illustration, synthetic inputs",
+      "git_blob": "303d9d6ee483f294120f5557781437de722b0e97",
+      "size": [
+        2400,
+        960
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "style": "算法原理图"
+    },
+    {
+      "path": "illustrations/directional-features.png",
+      "origin": "Original programmatic scientific illustration, synthetic inputs",
+      "git_blob": "91e269b2515112bc01d9ad0eeee59adffda27e9c",
+      "size": [
+        2400,
+        960
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "style": "算法原理图"
+    }
+  ],
+  "modified": [
+    "README.md",
+    "illustrations/README.md"
+  ],
+  "removed": [],
+  "verified_cleanup_candidates": [
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-macromolecule.svg",
+      "evidence": "圆角矩形 + EPN",
+      "meaning": "SBGN 标准符号，作为独立配图过于简单"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-simpleChemical.svg",
+      "evidence": "圆形 + EPN",
+      "meaning": "SBGN 标准符号，作为独立配图过于简单"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-unspecEntity.svg",
+      "evidence": "椭圆 + unspecified entity",
+      "meaning": "SBGN 标准符号，作为独立配图过于简单"
+    }
+  ],
+  "next_steps": [
+    "用户同意后先清理上述符号，并审查相邻的独立符号。同步处理 data/manifest.csv、data/catalog.json、索引和派生下载，核对计数与链接。保留完整通路图及图板。",
+    "补实验动物（黑鼠、白鼠、大鼠、兔和实验场景）及耗材（手套已有候选 assets/ppt-png/biomedical/bioicons/321901193ce2219b7f22.png）。",
+    "逐批补实验室与食品加工设备；优先侧前方约45度工程线稿及透明PNG；检验像素、Alpha及结构、登记来源并按用途和画风建索引。",
+    "每阶段提交可下载交接记录，暂停等待用户反馈。"
+  ],
+  "remaining": "全库逐图审查与画风分类仍待开展；当前双索引覆盖精选26张。"
+}
