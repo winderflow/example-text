@@ -2,7 +2,7 @@
 
 其中 24 张设备、动物与实验配图由 AI 生成，供识别设备、动物和展示实验流程使用。未为这些图片声明单独的开放许可证。
 
-共 26 张带透明通道的 PNG。点击中文名称可下载原始尺寸图片。食品设备与实验仪器用于流程示意，具体接口与尺寸以实物为准。
+共 30 张带透明通道的 PNG。点击中文名称可下载原始尺寸图片。食品设备与实验仪器用于流程示意，具体接口与尺寸以实物为准。
 
 ## 按用途找图
 
@@ -11,7 +11,7 @@
 | 食品与加工设备 | [卫生级离心泵](sanitary-pump.png?raw=true)、[旋转压片机](tablet-press.png?raw=true)、[不锈钢发酵罐](fermenter.png?raw=true)、[板式换热器](plate-exchanger.png?raw=true)、[冷冻干燥机](freeze-dryer.png?raw=true)、[管线式高剪切混合机](inline-mixer.png?raw=true)、[谷物粉双螺杆挤出机](extruder.png?raw=true)、[中试喷雾干燥系统](spray-dryer.png?raw=true) |
 | 生化与食品实验室 | [旋转蒸发仪](rotary-evaporator.png?raw=true)、[高效液相色谱仪](hplc.png?raw=true)、[分析天平](analytical-balance.png?raw=true)、[台式蠕动泵](peristaltic-pump.png?raw=true)、[移液器](pipette.png?raw=true)、[双目光学显微镜](microscope.png?raw=true)、[酶标仪](plate-reader.png?raw=true)、[树脂层析柱](resin-column.png?raw=true)、[微型离心机](microcentrifuge.png?raw=true) |
 | 注射与灌胃器材 | [球头弯式灌胃针](gavage-needle.png?raw=true)、[带针注射器](syringe.png?raw=true) |
-| 实验动物 | [实验小鼠](lab-mouse.png?raw=true)、[斑马鱼](zebrafish.png?raw=true) |
+| 实验动物 | [实验小鼠](lab-mouse.png?raw=true)、[斑马鱼](zebrafish.png?raw=true)、[实验大鼠侧视、取食与直立（4 张）](ratpack/README.md) |
 | 计算机硬件 | [双风扇显卡](graphics-card.png?raw=true)、[桌面工作站主机](workstation.png?raw=true)、[M.2 NVMe 固态硬盘](nvme.png?raw=true) |
 | 计算机视觉 | [卷积窗口](cnn-window.png?raw=true)、[方向特征提取](directional-features.png?raw=true) |
 
@@ -59,3 +59,7 @@
 - [方向特征提取](directional-features.png?raw=true) · 同一组合成颗粒分别经过横向和纵向 Sobel 滤波，响应图使用共同色阶。
 
 [本阶段交接记录](../docs/curation/2026-12-08-phase-01.json)
+
+## 科研动物插画
+
+[实验大鼠的四张透明 PNG](ratpack/README.md) · Ratpack
