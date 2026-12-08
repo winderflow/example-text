@@ -1,0 +1,13 @@
+{
+  "phase": 2,
+  "status": "prepared_not_applied",
+  "base": "b20de289130f36e12f92ab95761adec50479cc1b",
+  "bundle_file": "phase-02.bundle",
+  "bundle_sha256": "53355f63c17b249dab1793fda34174fdbc6874eafa53f3a02751604b4624b684",
+  "bundle_target": "0ca303ca5f12c5686c1dca7a76a5921beca89594",
+  "review_file": "phase-02-review.png",
+  "details_file": "2026-12-08-phase-02.json",
+  "main_modified": false,
+  "validation": "Git bundle verify passed. All 24994 retained catalog paths and PNG derivative paths found in target tree. Source and category counts matched. CSV asset IDs matched.",
+  "resume": "Review A-D. Use normal authenticated git to fetch the bundle, inspect its target and integrate via the repository's ordinary branch review process. Do not add a write-enabled Actions workflow."
+}

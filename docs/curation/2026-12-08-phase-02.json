@@ -1,0 +1,375 @@
+{
+  "repository": "winderflow/example-text",
+  "branch": "main",
+  "base_commit": "b20de289130f36e12f92ab95761adec50479cc1b",
+  "phase": 2,
+  "date": "2026-12-08",
+  "scope": "assets/biomedical/sbgn-scientific-diagrams",
+  "method": "Rendered all 48 original SVGs with Inkscape and visually reviewed. Removed isolated symbols and generic connector examples, retained full diagrams, deferred four comparative examples.",
+  "before": 25032,
+  "after": 24994,
+  "reviewed": [
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/referencecards/AF_L1V1.2.svg",
+      "action": "keep",
+      "id": 1,
+      "sha256": "ab5c5ca0563d09618bcfd553699711f20b52105f5fb6c755059fde4535b69f81"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/referencecards/ER_L1V2.0.svg",
+      "action": "keep",
+      "id": 2,
+      "sha256": "70afca0e7f6382708983d2051fb0100d5cf1e8a17cf0536a3bc366d9d60b3fbb"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/referencecards/PD_L1V2.0.svg",
+      "action": "keep",
+      "id": 3,
+      "sha256": "52b08b1b8e59a1d2b3dc42fc1a4d316f299bc5da4f8ab3e0b1bccd68dc84054d"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_examples/compartment_overlapping.svg",
+      "action": "await_user",
+      "id": 4,
+      "sha256": "95a2de8f2de6e9449f50d8be6d1baed1a576ac7ff16c18d9a5d56bf1d1df4f47",
+      "review_id": "A"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/and.svg",
+      "action": "delete",
+      "id": 5,
+      "sha256": "11ce1fbc944da0532f3e418636c20529bf4f4218070e34560dd2385cc429c56f"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/association.svg",
+      "action": "delete",
+      "id": 6,
+      "sha256": "52fc4c6f828ade4d7729682e0dc82bacefc4757ab6fe5dd4414593eec5a7c827"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/catalysis.svg",
+      "action": "delete",
+      "id": 7,
+      "sha256": "c58045f2a90f6ca4a5435a460c98ca19d7a90e72735ebb5f9140a7fb785bd027"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/consumption.svg",
+      "action": "delete",
+      "id": 8,
+      "sha256": "64fb0f23940a423373de41a782fa44d84b0af419de5249649fa146d0f028f0e0"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/dissociation.svg",
+      "action": "delete",
+      "id": 9,
+      "sha256": "575080f025aab09f6cc9543eeb9c651240afde67e052f1053c5fb13b7ed8c915"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/equivalence.svg",
+      "action": "delete",
+      "id": 10,
+      "sha256": "92e2b04c2b8fcdbb0c226c150f054c3a3978af5ecd8253c171985b6c483a4f34"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/inhibition.svg",
+      "action": "delete",
+      "id": 11,
+      "sha256": "a507f3d2a0dda13a1e9277fbb9896306401ee789ebfab731ac1c95c9816f2d02"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/labeledCloneMarker.svg",
+      "action": "await_user",
+      "id": 12,
+      "sha256": "3c2bc112a71f553fef7baa42ef345135826cb4f8cd81d616b4275d18aeb9adfc",
+      "review_id": "B"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/layout-orientation.svg",
+      "action": "await_user",
+      "id": 13,
+      "sha256": "53a8585cb4996ec6c16ce813454dcc87e9f7c357cf711acd6db8d9075c3f8af2",
+      "review_id": "C"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/modulation.svg",
+      "action": "delete",
+      "id": 14,
+      "sha256": "0714fa0d6d2f62f568d606120521e5d223b7254b5bcb7dd4cc0dcd0ae10a80a8"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/necessary_stim.svg",
+      "action": "delete",
+      "id": 15,
+      "sha256": "c32cf30312c79f5bbd9ef5ef01da51f1eacc7a0f6837eaabe1458a1c40ae3364"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/not.svg",
+      "action": "delete",
+      "id": 16,
+      "sha256": "3149434a0796d5d8fac6954a98ca4e3aa521318ef2879904285225e149cd789c"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/omitted.svg",
+      "action": "delete",
+      "id": 17,
+      "sha256": "bac498825b1ad260f64b2d94da3bf7340313f88f14dbd9bf4263e28d073d2346"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/or.svg",
+      "action": "delete",
+      "id": 18,
+      "sha256": "8d1ae5756dd3424c24793dbcb1296cf4841233e3c3317a9a97b611d2e9e4a52c"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/process.svg",
+      "action": "delete",
+      "id": 19,
+      "sha256": "a47870ff2e59a35433e62f121ecfdc64efe5c727804207f99ef51bbbbb474bc2"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/process_sidedness.svg",
+      "action": "delete",
+      "id": 20,
+      "sha256": "3137dda81babe87e54556eab5eddc4c56659524d5cf15dbff6731994e553773f"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/production.svg",
+      "action": "delete",
+      "id": 21,
+      "sha256": "721e4b0859c65b7682553187723d59589ac465dde7bffb359162675ac59bb2a9"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/sbgn_edge_taxonomy.svg",
+      "action": "keep",
+      "id": 22,
+      "sha256": "7be7febabc70c858359b708fcf9baaff33c0b88097eef315d973902e62c38c5c"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/sbgn_node_taxonomy.svg",
+      "action": "keep",
+      "id": 23,
+      "sha256": "bd39908dd2234d88d6c8ca4a78da5008bbba34f1d443c613bca99386d8ce089b"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/simpleCloneMarker.svg",
+      "action": "delete",
+      "id": 24,
+      "sha256": "5d61f0521711502827f7f48ea3d9ac54e8ce2bb967e74736af4bdab55f35a6e7"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/stateVariable.svg",
+      "action": "await_user",
+      "id": 25,
+      "sha256": "ab326b80f7d002dcef2e5fecf7f59ba08dc2b8f2c7c590621b6fb49ed98bcf6e",
+      "review_id": "D"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/stimulation.svg",
+      "action": "delete",
+      "id": 26,
+      "sha256": "b7b128a9e5557c44a7a21755ad8ffd726c42ce21fa8db1025d046c448f170b87"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/uncertain.svg",
+      "action": "delete",
+      "id": 27,
+      "sha256": "d882052052067564ab37d19a554bd67069cd998bd03585714d8e67791740e8e3"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/unitInformation.svg",
+      "action": "delete",
+      "id": 28,
+      "sha256": "692387d0e00df41539f6d5def902129a4044492c27b0e46d657aa29fb638a566"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-SourceAndSink.svg",
+      "action": "delete",
+      "id": 29,
+      "sha256": "03ab3a1c99df66024debea6e1edee5116c7f64278ced61359b903ec757644925"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-UnitOfInfo-BA.svg",
+      "action": "delete",
+      "id": 30,
+      "sha256": "37edd7f9f25329f2287e12ca114961f916bde977983746a0e20b0baf4134cb12"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-and.svg",
+      "action": "delete",
+      "id": 31,
+      "sha256": "b8d92930d89839ef6bdb2c6b792455f8db55a8c8ba11aefb970b5d7250fcf4fb"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-biological-activity.svg",
+      "action": "delete",
+      "id": 32,
+      "sha256": "bc96060445aaa259033630410842eca8f68c28513470bd13edac902b308228bb"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-catalysis.svg",
+      "action": "delete",
+      "id": 33,
+      "sha256": "f4d8139addcf9eebaf1f593682a67b21a7743b2df86dbaa7b6bdc9e9a90450b4"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-clone-marker.svg",
+      "action": "delete",
+      "id": 34,
+      "sha256": "9f94d9759064ff1d1528b85522972c76044c61cf0d8bac98a2f235e924658b4c"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-compartment.svg",
+      "action": "delete",
+      "id": 35,
+      "sha256": "e53376155216b38ca7ecf35bf5331d734cc23a58574be94eff14e56da0f65bfe"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-complex.svg",
+      "action": "delete",
+      "id": 36,
+      "sha256": "0aee5df75ed08d5e5f030385c11aa487b1320e58f470dbc2631fcf2d0ff609b4"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-consumption_production.svg",
+      "action": "delete",
+      "id": 37,
+      "sha256": "d0e469ac85b4fb21259e8698f4b3808242ff2ae498c8f34382fb2248b2a4e78f"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-inhibition.svg",
+      "action": "delete",
+      "id": 38,
+      "sha256": "9675892162985c809e1d6200733cf44846a75ebb48d2ed43d13a974ecb151cb2"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-macromolecule.svg",
+      "action": "delete",
+      "id": 39,
+      "sha256": "1232e17d7adb56a5c4ef65966443dbd9c4dd029c34c4f8391fed0f2f81296be4"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-not.svg",
+      "action": "delete",
+      "id": 40,
+      "sha256": "e5683a3b8f17cb5705c5a52e5fc7d03e45190ec8abd8e986138b25de53c608cf"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-nucleicAcidFeature.svg",
+      "action": "delete",
+      "id": 41,
+      "sha256": "57f14ccf95bd2e21eb0c5fd9ec8226ca54c3e505b796a6fed7adf19dcb0476d9"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-or.svg",
+      "action": "delete",
+      "id": 42,
+      "sha256": "a74b2fdb8e5f68d25119dba210570287bf5c0037345f51997881d6e73ff81958"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-perturbingAgent.svg",
+      "action": "delete",
+      "id": 43,
+      "sha256": "a41ff339b0a3e8fb29d7cefa1904152cbfe5deef7c2f90303f4dda3cd47664ae"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-process.svg",
+      "action": "delete",
+      "id": 44,
+      "sha256": "02c178f0d1523d1e4c8a32193c21abc53ef71c653ff3b43b976908a51dd9547b"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-simpleChemical.svg",
+      "action": "delete",
+      "id": 45,
+      "sha256": "9e0d5ac6d44607b8dfbbe630a369968af858aaa074dd8fae9cc2db9540379329"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-stimulation.svg",
+      "action": "delete",
+      "id": 46,
+      "sha256": "952c4cc0c73c0fd11085a3aa7033a58d256ce2c23fd54379c53831777f2ec366"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-unspecEntity.svg",
+      "action": "delete",
+      "id": 47,
+      "sha256": "f43421844cbd073c35916fb94e022282bd6df1feacde37473474f1a4519ddf46"
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/images/learning/iNOS_SBGN-ED.svg",
+      "action": "keep",
+      "id": 48,
+      "sha256": "f6ed6f79ff8ae2d8ed68a86a5e69e676e6b9db3c3fdc1337c620f7a589a214d1"
+    }
+  ],
+  "removed": [
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/and.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/association.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/catalysis.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/consumption.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/dissociation.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/equivalence.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/inhibition.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/modulation.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/necessary_stim.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/not.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/omitted.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/or.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/process.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/process_sidedness.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/production.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/simpleCloneMarker.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/stimulation.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/uncertain.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/unitInformation.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-SourceAndSink.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-UnitOfInfo-BA.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-and.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-biological-activity.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-catalysis.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-clone-marker.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-compartment.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-complex.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-consumption_production.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-inhibition.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-macromolecule.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-not.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-nucleicAcidFeature.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-or.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-perturbingAgent.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-process.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-simpleChemical.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-stimulation.svg",
+    "assets/biomedical/sbgn-scientific-diagrams/downloads/symbols/Symbol-unspecEntity.svg"
+  ],
+  "review_image": "docs/curation/phase-02-review.png",
+  "selected_png_before": 26,
+  "selected_png_after": 27,
+  "new_images": 0,
+  "newly_indexed_png": {
+    "path": "assets/ppt-png/biomedical/bioicons/321901193ce2219b7f22.png",
+    "author": "Riccardo-Iacovelli",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-0/General_items/Riccardo-Iacovelli/nitrile-gloves.svg",
+    "license": "CC0-1.0",
+    "size": [
+      1983,
+      2400
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "f6af6a1b09630ef71eb318f0570980fd0efb2cbd4c05a7e300ee197716249803",
+    "style": "扁平插画"
+  },
+  "verification": [
+    "All remaining catalog and CSV IDs identical",
+    "Source selections equal on-disk SBGN paths",
+    "Removed IDs absent from PPT render, deck and selection registries"
+  ],
+  "next_steps": [
+    "Resolve A–D using user feedback; retain pending a decision.",
+    "Review SBOL MolecularSpecies and neighboring glyphs by rendering originals; preserve complete circuits.",
+    "Expand transparent animal and equipment assets, record license and style."
+  ]
+}
