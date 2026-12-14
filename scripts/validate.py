@@ -3,6 +3,7 @@
 import csv
 import hashlib
 import json
+from catalog_io import open_index
 import re
 import struct
 import zipfile
@@ -12,7 +13,8 @@ from pathlib import Path
 from collect_web_images import dimensions
 
 root=Path(__file__).resolve().parents[1]
-data=json.loads((root/'data/catalog.json').read_text())
+with open_index(root/'data/catalog.json', encoding='utf-8') as index:
+    data=json.load(index)
 locks={s['id']:s for s in json.loads((root/'data/sources.lock.json').read_text())['sources']}
 assert {s['id'] for s in data['sources']}==set(locks),'Missing source catalog entry'
 assert all(s.get('kind') in {'specialist','supporting'} for s in data['sources'])
@@ -97,7 +99,7 @@ actual={f.relative_to(root).as_posix() for f in (root/'assets').rglob('*') if f.
 assert actual==paths,'Unindexed or missing original image'
 assert counts==Counter({s['id']:s['count'] for s in data['sources']})
 assert categories==Counter({c['id']:c['count'] for c in data['categories']})
-with (root/'data/manifest.csv').open(encoding='utf-8-sig',newline='') as fp:
+with open_index(root/'data/manifest.csv', encoding='utf-8-sig',newline='') as fp:
     rows=list(csv.DictReader(fp));assert len(rows)==len(seen)
     assert {r['sha256'] for r in rows}=={a['sha256'] for a in data['assets']}
 if png_paths:

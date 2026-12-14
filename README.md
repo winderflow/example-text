@@ -1,12 +1,12 @@
 # 科研绘图开放素材库
 
-为论文示意图、实验流程图、科研海报和课件整理的开放素材库。现有 **25,032 张原始图片，来自55个上游仓库**：20,835个SVG、3,233张JPEG和964张原始PNG。另保留418张长边2400像素的PNG兼容版本，以及72图、20页的PowerPoint素材板；格式转换不重复计为新图片。
+为论文示意图、实验流程图、科研海报和课件整理的开放素材库。现有 **23,373 张原始图片，来自55个上游仓库**：19,176个SVG、3,233张JPEG和964张原始PNG。另保留418张长边2400像素的PNG兼容版本，以及72图、20页的PowerPoint素材板；格式转换不重复计为新图片。
 
-首批检索：2026-11-02；PPT质量整理：2026-11-03；最近新图扩展：2026-11-06。素材原始字节保持不变，逐图保存作者、许可证、固定版本来源及 SHA-256。**本库没有统一的素材许可证**；详见 [许可与署名指南](docs/LICENSES.md)。
+首批检索：2026-11-02；PPT质量整理：2026-11-03；最近整理：2026-12-14。素材原始字节保持不变，逐图保存作者、许可证、固定版本来源及 SHA-256。**本库没有统一的素材许可证**；详见 [许可与署名指南](docs/LICENSES.md)。
 
 ## 浏览与下载
 
-- **[30 张透明科研 PNG，按用途或画风下载](illustrations/README.md)**。实验动物、注射与灌胃器材、食品工厂设备、实验仪器及计算机硬件，另有卷积与方向特征提取例图。支持工程线稿、写实 CGI、写实动物插画、科研插画和算法原理图。
+- **[31 张透明科研 PNG，按用途或画风下载](illustrations/README.md)**。实验动物、注射与灌胃器材、食品工厂设备、实验仪器及计算机硬件，另有卷积与方向特征提取例图。支持工程线稿、写实 CGI、写实动物插画、科研插画、扁平插画和算法原理图。
 
 - **[最新新增2,044张：按用途、学科和来源下载](docs/MORE-OPEN-ART-2026-11-06.md)**：1,924个SVG，重点补充实验电子器件、机械/FEM、SBGN、神经心理及彩色科研交流图形。
 
@@ -24,13 +24,13 @@
 
 - 打开 [在线图库（Pages 启用后可用）](https://winderflow.github.io/example-text/)，按学科、素材库、许可证和中英文关键词筛选；点击卡片可下载原始 SVG、查看来源和复制署名。
 - 直接在下方分类目录下载单图；批量获取可使用 GitHub 的 **Code → Download ZIP** 或 `git clone https://github.com/winderflow/example-text.git`。
-- 全量目录与逐图署名：[manifest.csv](data/manifest.csv)（可用 Excel 打开）、[catalog.json](data/catalog.json)。下载 SVG 时同时保留对应的署名和许可记录。
+- 全量目录与逐图署名：[manifest.csv.gz](data/manifest.csv.gz)（解压后用 Excel 打开）、[catalog.json.gz](data/catalog.json.gz)（网站构建时会自动解压这两个文件）。下载 SVG 时同时保留对应的署名和许可记录。
 - SVG 可导入 Inkscape、Illustrator、PowerPoint 等软件；电路符号库为一张整图，可在矢量编辑器中选取元件。SVG 不是位图照片库。
 
 | 学科分类 | 原图文件数 |
 | --- | ---: |
-| [生物医学](assets/biomedical/) | 10,502 |
-| [化学与分子](assets/chemistry/) | 1,693 |
+| [生物医学](assets/biomedical/) | 9,258 |
+| [化学与分子](assets/chemistry/) | 1,278 |
 | [生态与物种](assets/ecology/) | 1,610 |
 | [地理、气象与空间](assets/earth-space/) | 3,729 |
 | [工程与物理](assets/engineering/) | 3,625 |
@@ -43,7 +43,7 @@
 | --- | --- | ---: | --- | --- |
 | [Bioicons（含 Servier / Togo）](https://github.com/duerrsimon/bioicons) | 科研专题 | 2,819 | 逐图授权 | 生物、医学、植物、实验器材；含经 Bioicons 分发的 Servier 与 DBCLS 素材，保留其历史逐图许可。 |
 | [ID & Immunology Icons](https://github.com/apsmunro/bioicons-id) | 科研专题 | 347 | CC0-1.0 | 病原体、免疫细胞、器官与感染传播，含彩色和单色版本。 |
-| [Reactome Illustrations](https://github.com/reactome/reactome_illustrations) | 科研专题 | 2,512 | Apache-2.0 | Reactome 官方蛋白、细胞、组织和通路组件，以及完整生物通路插画；图标保留原始 XML 元数据。 |
+| [Reactome Illustrations](https://github.com/reactome/reactome_illustrations) | 科研专题 | 961 | Apache-2.0 | Reactome 官方蛋白、细胞、组织和通路组件，以及完整生物通路插画；图标保留原始 XML 元数据。 |
 | [EMBL-EBI Science Icons](https://github.com/ebiwd/EBI-Icon-fonts) | 科研专题 | 80 | CC-BY-SA-4.0 | 仅选 chemistry、conceptual、species 科学符号，不含第三方品牌和通用字库。 |
 | [Health Icons](https://github.com/resolvetosavelives/healthicons) | 科研专题 | 2,128 | CC0-1.0 | 公共卫生、症状、医疗设备、人体与医疗服务图标，保留上游样式。 |
 | [OpenMoji 科研选集](https://github.com/hfg-gmuend/openmoji) | 通用绘图符号 | 419 | CC-BY-SA-4.0 | 动物、植物、地理天气、科学与技术主题彩色符号；逐图作者信息。 |
@@ -73,7 +73,7 @@
 | [OpenStax 大学物理开放插画](https://github.com/openstax/osbooks-university-physics-bundle) | 科研专题 | 499 | CC-BY-4.0 | 固定CC BY4快照中的力学、电路、电磁学、波动及现代物理原图；保留实际尺寸和章节证据。 |
 | [CPM LabIcons 实验室仪器插画](https://github.com/Center-for-Proteomics-and-Metabolomics/LabIcons) | 科研专题 | 10 | CC-BY-4.0 | 质谱仪、色谱设备、离心机与耗材透明PNG原图；逐图保留作者和ORCID署名。 |
 | [WikiPathways 完整通路图](https://github.com/wikipathways/wikipathways-assets) | 科研专题 | 2,219 | CC0-1.0 | 官方approved-GPML下游完整SVG通路图；逐图保留物种、作者、版本和固定JSON元数据地址。 |
-| [SBOL Visual 合成生物学图形](https://github.com/SynBioDex/SBOL-visual) | 科研专题 | 77 | CC0-1.0 / CC-BY-4.0 | 基因序列功能、分子与相互作用标准符号及基因线路示例；不收已弃用图形和尺寸规范图板。 |
+| [SBOL Visual 合成生物学图形](https://github.com/SynBioDex/SBOL-visual) | 科研专题 | 11 | CC0-1.0 / CC-BY-4.0 | 基因序列功能、分子与相互作用标准符号及基因线路示例；不收已弃用图形和尺寸规范图板。 |
 | [OpenStax 护理与药理历史开放插画](https://github.com/openstax/osbooks-nursing-external-bundle) | 科研专题 | 64 | CC-BY-4.0 | 历史CC BY4固定版本中的药理、营养与公共卫生原图；逐图排查第三方图片及已收教材改编。 |
 | [EMBL-EBI Anatomogram 解剖轮廓](https://github.com/ebi-gene-expression-group/anatomogram) | 科研专题 | 31 | CC-BY-4.0 | 人体、脑、模式动物与植物原始SVG；灰色轮廓及隐藏器官高亮层保持原样。 |
 | [OpenStax 天文学历史开放插画](https://github.com/openstax/osbooks-astronomy) | 科研专题 | 119 | CC-BY-4.0 | 历史CC BY4固定版本中的天球、行星、恒星及宇宙学示意图；按真实标准像素尺寸收录。 |
@@ -90,7 +90,7 @@
 | [Fluent 科研彩色插图选集](https://github.com/microsoft/fluentui-emoji) | 通用绘图符号 | 443 | MIT | Microsoft彩色SVG科研交流图形；每主题仅Color默认版本，不重复Flat、3D或肤色变体。 |
 | [Fritzing 实验电子器件插图](https://github.com/fritzing/fritzing-parts) | 科研专题 | 708 | CC-BY-SA-3.0 | 传感器、实验板、控制器、电机、显示、供电与电子元件原始breadboard-view SVG；保留器件作者及FZP证据。 |
 | [FreeCAD 专业工程科学图形](https://github.com/FreeCAD/FreeCAD) | 科研专题 | 269 | 逐图 LGPL-2.1-or-later / CC-BY-SA-4.0 | 机械、有限元、流体、机器人、测量与参数化几何SVG；保留逐图作者和原LGPL2+声明，明确本次版本选择。 |
-| [SBGN 生物过程标准图形](https://github.com/sbgn/sbgn.github.io) | 科研专题 | 48 | CC0-1.0 | 生物过程符号、规范示例、参考图板和iNOS通路SVG；保留原始标注及规范版本。 |
+| [SBGN 生物过程标准图形](https://github.com/sbgn/sbgn.github.io) | 科研专题 | 6 | CC0-1.0 | 生物过程符号、规范示例、参考图板和iNOS通路SVG；保留原始标注及规范版本。 |
 | [Biodraw 生物学参数化示意图](https://github.com/deangeckt/biodraw) | 科研专题 | 49 | MIT | 上游已发布的细胞、神经元、微生物、动物及实验仪器PNG；是参数化示意图，未重新生成或放大。 |
 | [OpenStax 心理与神经科学历史开放图](https://github.com/openstax/osbooks-psychology) | 科研专题 | 59 | CC-BY-4.0 | 固定历史CC BY4版本中的脑、神经、感知、学习和科研方法示意图，逐图排除第三方图像。 |
 | [Ratpack 实验鼠与行为图形](https://github.com/eackermann/ratpack) | 科研专题 | 12 | MIT | 为出版物和研究插画绘制的实验鼠及行为场景SVG，保留原作及嵌入组件，不重复总览图板或PNG版本。 |

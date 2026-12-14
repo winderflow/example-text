@@ -17,7 +17,13 @@ const { chromium } = require('playwright');
 const ROOT = path.resolve(__dirname, '..');
 const RENDER_VERSION = 'svg-ppt-png-v1';
 const sha256 = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
-const readJSON = filename => JSON.parse(fs.readFileSync(filename, 'utf8'));
+function readJSON(filename) {
+  const compressed = filename.endsWith('.gz') ? filename : filename + '.gz';
+  if (fs.existsSync(compressed)) {
+    return JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(compressed)).toString('utf8'));
+  }
+  return JSON.parse(fs.readFileSync(filename, 'utf8'));
+}
 
 function argumentsFrom(argv) {
   const options = { selection: path.join(ROOT, 'data/ppt-selection.json'), catalog: path.join(ROOT, 'data/catalog.json'), outputRoot: ROOT, workers: 2, timeout: 60000, force: false };

@@ -5,6 +5,7 @@ Optional dependency: python-pptx==1.0.2. No drawing or image content is synthesi
 """
 import hashlib
 import json
+from catalog_io import open_index
 from pathlib import Path
 from urllib.parse import quote
 
@@ -32,7 +33,9 @@ def picture(slide,asset,x,y,w,h):
     slide.shapes.add_picture(str(ROOT/asset['ppt_png_path']),Inches(x+(w-pw)/2),Inches(y+(h-ph)/2),width=Inches(pw),height=Inches(ph))
 
 def main():
-    data=json.loads((ROOT/'data/catalog.json').read_text());selection=json.loads((ROOT/'data/ppt-selection.json').read_text())
+    with open_index(ROOT/'data/catalog.json', encoding='utf-8') as index:
+        data=json.load(index)
+    selection=json.loads((ROOT/'data/ppt-selection.json').read_text())
     byid={a['id']:a for a in data['assets']};allart=[byid[i] for i in selection['asset_ids'] if byid[i].get('ppt_png_path')]
     chosen=[];seen=set();budget=0
     def take(candidates,count):

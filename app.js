@@ -403,7 +403,18 @@
     }
   });
   elements.count.tabIndex = -1;
-  fetch('data/catalog.json').then(response => { if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json(); }).then(initialize).catch(error => {
+  async function loadCatalog() {
+    const url = document.currentScript?.dataset.catalog || 'data/catalog.json';
+    const response = await fetch(url);
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    if (!url.endsWith('.gz')) return response.json();
+    // A local server can send the gzip file as-is or apply Content-Encoding.
+    const bytes = new Uint8Array(await response.arrayBuffer());
+    if (bytes[0] !== 0x1f || bytes[1] !== 0x8b) return JSON.parse(new TextDecoder().decode(bytes));
+    const decoded = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+    return new Response(decoded).json();
+  }
+  loadCatalog().then(initialize).catch(error => {
     elements.count.textContent = '素材目录加载失败';
     elements.loading.hidden = false;
     elements.loading.replaceChildren(node('span', 'error-symbol', '!'), node('p', '', '暂时无法读取素材目录。请通过 HTTP 服务或 GitHub Pages 打开本站，再刷新重试。'));

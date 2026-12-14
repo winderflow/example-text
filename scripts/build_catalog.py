@@ -5,6 +5,7 @@ import configparser
 import csv
 import hashlib
 import json
+from catalog_io import index_path, open_index
 import re
 import shutil
 import subprocess
@@ -106,7 +107,10 @@ def check_svg(raw, allow_static_html=False):
 def main():
     parser=argparse.ArgumentParser(); parser.add_argument('--sources',type=Path,required=True);parser.add_argument('--only',nargs='+',help='Reimport selected source IDs and preserve other verified inventory'); args=parser.parse_args()
     lock=json.loads((ROOT/'data/sources.lock.json').read_text()); assets=[]; sources=[]; excluded=[]
-    previous_catalog=json.loads((ROOT/'data/catalog.json').read_text()) if (ROOT/'data/catalog.json').exists() else {}
+    previous_catalog = {}
+    if index_path(ROOT/'data/catalog.json').is_file():
+        with open_index(ROOT/'data/catalog.json', encoding='utf-8') as index:
+            previous_catalog = json.load(index)
     previous=previous_catalog.get('assets',[])
     if args.only:
         if not previous_catalog:raise SystemExit('--only requires an existing verified catalog')
@@ -206,7 +210,14 @@ def main():
             for f in sorted((p/'icons').rglob('*.svg')):
                 if f not in imported:add(f,'biomedical',SUB.get(f.parent.name,f.parent.name),'cc-0','Alasdair Munro',tags=['variant 变体'])
         elif sid=='reactome':
+            review_file = ROOT/'data/curation-reactome.json'
+            review = json.loads(review_file.read_text(encoding='utf-8')) if review_file.exists() else {}
             for f in sorted((p/'icons').glob('*.svg')):
+                original = f.relative_to(p).as_posix()
+                expected = review.get('excluded', {}).get(original)
+                if expected and hashlib.sha256(f.read_bytes()).hexdigest() == expected:
+                    excluded.append({'source': sid, 'path': original, 'reason': review['reason']})
+                    continue
                 xml=f.with_suffix('.xml');meta=ET.parse(xml).getroot();cats=[x.text for x in meta.findall('categories/category') if x.text]
                 if meta.findtext('skip')=='true':
                     excluded.append({'source':sid,'path':str(f.relative_to(p)),'reason':'upstream skip=true'});continue
@@ -375,9 +386,11 @@ def main():
     rank={s['id']:i for i,s in enumerate(lock['sources'])};sources.sort(key=lambda s:rank[s['id']]);assets.sort(key=lambda a:(rank[a['source']],a['original_path']))
     for a in assets:a.setdefault('format',Path(a['path']).suffix.lower().lstrip('.'))
     catalog=dict(generated_at=lock['retrieved_at'],sources=sources,categories=[dict(id=k,name=v,count=counts[k]) for k,v in CATEGORIES.items()],format_counts=dict(Counter(a['format'] for a in assets)),assets=assets)
-    (ROOT/'data/catalog.json').write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':'))+'\n')
+    with open_index(ROOT/'data/catalog.json', 'w', encoding='utf-8') as index:
+        json.dump(catalog, index, ensure_ascii=False, separators=(',', ':'))
+        index.write('\n')
     (ROOT/'data/excluded.json').write_text(json.dumps(excluded,ensure_ascii=False,indent=2)+'\n')
-    with (ROOT/'data/manifest.csv').open('w',newline='',encoding='utf-8-sig') as fp:
+    with open_index(ROOT/'data/manifest.csv', 'w',newline='',encoding='utf-8-sig') as fp:
         fields=['id','name','category','subcategory','source','path','format','pixel_width','pixel_height','quality_tier','minimum_long_edge','minimum_short_edge','license','license_url','author','author_url','source_url','sha256','bytes','commit','attribution','ppt_png_path','ppt_png_width','ppt_png_height','ppt_png_sha256','requires_png_fallback','evidence_url','reference_url','metadata_url','metadata_sha256','pathway_id','pathway_revision','organism','original_license_declaration','unicode'];w=csv.DictWriter(fp,fieldnames=fields,extrasaction='ignore');w.writeheader();w.writerows(assets)
     print(f'Total: {len(assets)} original images, {sum(x["bytes"] for x in assets)/1e6:.1f} MB; excluded {len(excluded)}')
 

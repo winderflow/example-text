@@ -4,7 +4,7 @@ Copyright (c) 2026 winderflow
 
 This license applies to the original gallery website and scripts only.
 Third-party assets and their accompanying upstream files retain their
-individual licenses, documented in data/catalog.json and licenses/.
+individual licenses, documented in data/catalog.json.gz and licenses/.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

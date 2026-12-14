@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="light">
   <title>科研绘图开放素材库</title>
   <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+  <script src="app.js" defer data-catalog="data/catalog.json.gz"></script>
 </head>
 <body>
   <a class="skip-link" href="#gallery">跳转到素材检索</a>
@@ -42,6 +42,6 @@
   <footer class="site-footer wrap"><p><span class="footer-mark" aria-hidden="true">✳</span> 科研绘图开放素材库</p><p>尊重创作者 · 保留来源 · 让知识自由流动</p><p id="updated-at"></p></footer>
 
   <dialog id="asset-dialog" aria-labelledby="detail-title"><div class="dialog-shell"><button id="close-dialog" class="close-button" type="button" aria-label="关闭素材详情">×</button><div class="detail-preview"><img id="detail-image" alt=""></div><div class="detail-content"><p id="detail-category" class="eyebrow"></p><h2 id="detail-title"></h2><p id="detail-subcategory" class="muted"></p><dl class="detail-metadata"><div><dt>作者</dt><dd id="detail-author"></dd></div><div><dt>来源</dt><dd id="detail-source"></dd></div><div><dt>许可证</dt><dd id="detail-license"></dd></div><div id="detail-original-row" hidden><dt>原图尺寸</dt><dd id="detail-original-size"></dd></div><div id="detail-png-row" hidden><dt>PNG 尺寸</dt><dd id="detail-png-size"></dd></div></dl><p id="preview-note" class="preview-note" hidden></p><p id="license-note" class="license-note"></p><label for="attribution">署名文本</label><textarea id="attribution" readonly rows="4"></textarea><button id="copy-attribution" type="button" class="text-button">复制署名文本 <span aria-hidden="true">⧉</span></button><p id="copy-status" class="copy-status" role="status"></p><div class="detail-actions"><a id="download-asset" class="primary-button" download>下载原始文件 <span aria-hidden="true">↓</span></a><a id="download-ppt-png" class="secondary-button" download hidden>下载高清 PNG ↓</a><a id="original-source" class="secondary-button" target="_blank" rel="noopener noreferrer">查看上游来源 ↗</a></div><p class="detail-footnote"><span id="detail-format-note">高清 PNG 可直接插入 PowerPoint；SVG 可保持矢量缩放。</span><a href="docs/PPT-GUIDE.md">查看使用指南 ↗</a> · <a href="downloads/ppt-illustrations.pptx" download>下载PPT素材板 ↓</a><br>如修改素材，需按适用许可证注明修改；涉及商标、肖像或其他权利时，另行确认相应用途。</p></div></div></dialog>
-  <noscript><p class="noscript wrap">此素材检索界面需要 JavaScript。你仍可在仓库的 assets 目录浏览原始素材，并通过 data/catalog.json 查询来源和授权。</p></noscript>
+  <noscript><p class="noscript wrap">此素材检索界面需要 JavaScript。你仍可在仓库的 assets 目录浏览原始素材，并通过 data/catalog.json.gz 查询来源和授权。</p></noscript>
 </body>
 </html>

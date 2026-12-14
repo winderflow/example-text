@@ -11,7 +11,8 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 const { chromium } = require('playwright');
 const root = path.resolve(__dirname, '..');
-const catalog = JSON.parse(fs.readFileSync(path.join(root, 'data/catalog.json'), 'utf8'));
+const catalogBytes = require('node:zlib').gunzipSync(fs.readFileSync(path.join(root, 'data/catalog.json.gz')));
+const catalog = JSON.parse(catalogBytes.toString('utf8'));
 const isNativeBitmap = asset => /\.(png|jpe?g)$/i.test(asset.path) && Number(asset.pixel_width) > 0 && Number(asset.pixel_height) > 0;
 const isNativeHighres = asset => isNativeBitmap(asset) && Math.max(Number(asset.pixel_width), Number(asset.pixel_height)) >= 1600;
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg' };
@@ -49,7 +50,7 @@ const server = http.createServer((request, response) => {
     assert.equal(await page.locator('.source-card').count(), catalog.sources.length);
     assert.equal(await page.locator('.source-kind-specialist').count(), catalog.sources.filter(source => source.kind === 'specialist').length);
     assert.equal(await page.locator('.source-kind-supporting').count(), catalog.sources.filter(source => source.kind === 'supporting').length);
-    console.log(`Initial catalog rendered in ${Math.round(loadTime)} ms (${catalog.assets.length} assets; ${fs.statSync(path.join(root, 'data/catalog.json')).size} JSON bytes).`);
+    console.log(`Initial catalog rendered in ${Math.round(loadTime)} ms (${catalog.assets.length} assets; ${catalogBytes.length} JSON bytes).`);
 
     for (const query of ['细胞', '显微镜', '电阻', '岩性', '地震']) {
       await page.locator('#search').fill(query);

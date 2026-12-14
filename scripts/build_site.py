@@ -4,6 +4,7 @@
 Only the built catalog receives delivery URLs. Repository assets and the source
 catalog remain unchanged; the current commit pins every external file version.
 """
+import gzip
 import json
 import os
 import re
@@ -92,11 +93,22 @@ def build_site(root, dest):
         shutil.copytree(root / name, dest / name, ignore=ignore if name == 'assets' else None)
     if (root / 'downloads').is_dir():
         shutil.copytree(root / 'downloads', dest / 'downloads')
+    if (root / 'illustrations').is_dir():
+        shutil.copytree(root / 'illustrations', dest / 'illustrations')
+    for name in ('catalog.json', 'manifest.csv'):
+        packed = dest / 'data' / (name + '.gz')
+        if packed.exists():
+            with gzip.open(packed, 'rb') as source, (dest / 'data' / name).open('wb') as output:
+                shutil.copyfileobj(source, output)
+    index_html = dest / 'index.html'
+    index_html.write_text(index_html.read_text(encoding='utf-8').replace(
+        ' data-catalog="data/catalog.json.gz"', ''), encoding='utf-8')
     catalog_file = dest / 'data' / 'catalog.json'
     catalog = json.loads(catalog_file.read_text(encoding='utf-8'))
     catalog['delivery'] = {'base_url': base_url, 'external_paths': external_paths}
     catalog_file.write_text(json.dumps(catalog, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
-    for filename in [dest / 'README.md', *(dest / 'docs').rglob('*.md')]:
+    for filename in [dest / 'README.md', *(dest / 'docs').rglob('*.md'),
+                     *(dest / 'illustrations').rglob('*.md')]:
         rewrite_document_links(filename, dest, external_paths, base_url)
     total = sum(path.stat().st_size for path in dest.rglob('*') if path.is_file())
     if total > MAX_SITE_BYTES:
