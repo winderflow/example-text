@@ -1,10 +1,152 @@
 {
   "repository": "winderflow/example-text",
   "branch": "main",
-  "base_commit": "71985acc5f525f79e1ab5dde336a9a75faf9d2b5",
   "phase": 4,
   "date": "2026-12-14",
-  "prior_bundle": "e6b5ba58a5c04f29f4cfa9db96b65d3ac6a06fb6",
+  "base_commit": "71985acc5f525f79e1ab5dde336a9a75faf9d2b5",
+  "status": "cleanup_integrated_into_main_pending_new_review_choices",
+  "work_commit": "93246fdc389dfe5ed2a90f3857145ab15f402bd5",
+  "work_tree": "884ba6cbaed2598b986096872465c489d695d6da",
+  "commits": {
+    "review": "557f5f7d1239e673fee030017ffd19ed2860615f",
+    "assets_and_catalog": "0a5fc6ac5b49e324843d79bec9d9cdbd96c66d32",
+    "source": "499bc688a8ffefb4c9141eefb6e8a5ca856021e8",
+    "links": "93246fdc389dfe5ed2a90f3857145ab15f402bd5"
+  },
+  "resume": {
+    "requested_model": "6.3 Astra",
+    "mode_scope": "user preference for this task, no change to model settings or GitHub workflows",
+    "prior_bundle": "e6b5ba58a5c04f29f4cfa9db96b65d3ac6a06fb6",
+    "prior_handoff": "https://github.com/winderflow/example-text/blob/b568857283f51046186ee351d26478aa73ac5c79/docs/curation/2026-12-09-phase-03.json",
+    "prior_result": "The prior bundle's 108 deletions are already in main. Do not replay it. Read the current main head and use this file as the decision ledger.",
+    "next_phase": 5,
+    "awaiting_input": "Reactome A01–A25, B01–B09, C01–C44, D01–D15. Old SBGN choices refer to different images.",
+    "user_requirements": [
+      "Remove very crude standalone geometry or labels. Keep full figures and source attribution. Show questionable images before deletion.",
+      "Prefer true transparent high-resolution PNG, laboratory animals, experimental consumables, computing hardware and ML illustrations, laboratory and food equipment in 45-degree engineering line art. Index by use and visual style.",
+      "Pause after each stage. Provide plain Chinese summary, previews for ambiguous items and a downloadable JSON."
+    ]
+  },
+  "counts": {
+    "originals_before": 25032,
+    "prior_removed": 108,
+    "reactome_icons_reviewed": 2257,
+    "reactome_removed": 1551,
+    "reactome_xml_sidecars_removed": 1551,
+    "retained_pending": 93,
+    "retained_other_icons": 613,
+    "pathway_plates_retained": 255,
+    "cumulative_removed": 1659,
+    "originals_after": 23373,
+    "ppt_renders": 418,
+    "source_count": 55,
+    "sbgn_removed": 42,
+    "sbol_removed": 66,
+    "sbgn_kept": 6,
+    "sbol_kept": 11,
+    "reactome_kept": 961,
+    "format_counts": {
+      "svg": 19176,
+      "jpeg": 3233,
+      "png": 964
+    },
+    "ppt_slides": 20,
+    "ppt_images": 72
+  },
+  "storage": {
+    "catalog": "data/catalog.json.gz",
+    "manifest": "data/manifest.csv.gz",
+    "deployed_formats": [
+      "data/catalog.json",
+      "data/manifest.csv"
+    ],
+    "reimport_filter": "data/curation-reactome.json",
+    "catalog_gzip_git_blob": "366f5259b81f3f52ed639bf8987b8205ea40bc57",
+    "manifest_gzip_git_blob": "b1030f99ffbfeeb47ea33d37a1a951d70a9df4b3",
+    "compatibility": "Repository uses gzip. Downstream consumers must decompress the files. A Pages build also writes uncompressed exports. Sources and web client updated. 50 existing download pages updated.",
+    "superseded_paths": [
+      "data/catalog.json",
+      "data/manifest.csv"
+    ],
+    "source_selections": [
+      "data/source-selections/sbgn-scientific-diagrams.json",
+      "data/source-selections/sbol-visual.json"
+    ],
+    "reactome_filter": "Match both source-relative path and SHA-256 before excluding during reimport."
+  },
+  "curated": {
+    "index": "illustrations/README.md",
+    "png_count": 31,
+    "added_to_index_only": [
+      {
+        "name": "丁腈手套",
+        "path": "assets/ppt-png/biomedical/bioicons/321901193ce2219b7f22.png",
+        "size": [
+          1983,
+          2400
+        ],
+        "git_blob": "d1a2054be822199b0e19a2f0476e9387bee9dfba",
+        "author": "Riccardo Iacovelli",
+        "license": "CC0-1.0",
+        "style": "扁平插画"
+      }
+    ],
+    "new_png_files_committed": 0,
+    "not_committed": "Animal image drafts and trial exports from the interrupted session are not part of this Git tree. Check existing illustrations/ratpack and lab-mouse.png before adding more."
+  },
+  "validation": {
+    "verified_commit": "93246fdc389dfe5ed2a90f3857145ab15f402bd5",
+    "github_actions": "https://github.com/winderflow/example-text/actions/runs/49387262998",
+    "github_actions_conclusion": "success",
+    "github_checks": [
+      "scripts/validate.py",
+      "python -m unittest discover -s tests -p 'test_*.py'",
+      "scripts/collect_web_images.py --self-test",
+      "node --check app.js"
+    ],
+    "pages_build": "not run in this push",
+    "pages_deployed": false,
+    "post_commit_tree_checks": {
+      "missing_prior_removals_expected": 108,
+      "prior_removals_still_present": 0,
+      "reactome_image_and_xml_decision_mismatches": 0,
+      "reactome_filter_sha256_matched": 1551,
+      "thumbnail_review_id_matches": 93,
+      "matched_local_links_in_edited_documents": 4171,
+      "broken_links_in_checked_set": 0
+    },
+    "earlier_local_validation": "All 23373 files, 418 renders, category, source, dimensions and hashes checked locally. 17 unit tests and browser tests passed before interruption. Restored compressed indexes from curation/phase-04-indexes and reconciled retained IDs with base CSV."
+  },
+  "previously_approved": [
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_examples/compartment_overlapping.svg",
+      "sha256": "95a2de8f2de6e9449f50d8be6d1baed1a576ac7ff16c18d9a5d56bf1d1df4f47",
+      "decision": "delete",
+      "previous_review_id": "A",
+      "reason": "User explicitly approved deletion."
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/labeledCloneMarker.svg",
+      "sha256": "3c2bc112a71f553fef7baa42ef345135826cb4f8cd81d616b4275d18aeb9adfc",
+      "decision": "delete",
+      "previous_review_id": "B",
+      "reason": "User explicitly approved deletion."
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/layout-orientation.svg",
+      "sha256": "53a8585cb4996ec6c16ce813454dcc87e9f7c357cf711acd6db8d9075c3f8af2",
+      "decision": "delete",
+      "previous_review_id": "C",
+      "reason": "User explicitly approved deletion."
+    },
+    {
+      "path": "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/stateVariable.svg",
+      "sha256": "ab326b80f7d002dcef2e5fecf7f59ba08dc2b8f2c7c590621b6fb49ed98bcf6e",
+      "decision": "delete",
+      "previous_review_id": "D",
+      "reason": "User explicitly approved deletion."
+    }
+  ],
   "prior_removals": [
     "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/and.svg",
     "assets/biomedical/sbgn-scientific-diagrams/downloads/spec_images/association.svg",
@@ -115,37 +257,26 @@
     "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/terminator/terminator.svg",
     "assets/biomedical/sbol-visual/Glyphs/SequenceFeatures/unspecified/halfround-rectangle.svg"
   ],
-  "prior_decision": "SBGN A-D removed by user request",
-  "counts": {
-    "originals_before": 25032,
-    "prior_removed": 108,
-    "reactome_icons_reviewed": 2257,
-    "reactome_removed": 1551,
-    "reactome_xml_sidecars_removed": 1551,
-    "retained_pending": 93,
-    "retained_other_icons": 613,
-    "pathway_plates_retained": 255,
-    "cumulative_removed": 1659,
-    "originals_after": 23373,
-    "ppt_renders": 418,
-    "source_count": 55
-  },
-  "storage": {
-    "catalog": "data/catalog.json.gz",
-    "manifest": "data/manifest.csv.gz",
-    "deployed_formats": [
-      "data/catalog.json",
-      "data/manifest.csv"
-    ],
-    "reimport_filter": "data/curation-reactome.json"
-  },
   "review": "docs/curation/phase-04-review.md",
+  "review_url": "https://github.com/winderflow/example-text/blob/93246fdc389dfe5ed2a90f3857145ab15f402bd5/docs/curation/phase-04-review.md",
   "groups": {
     "A": "受体及相关简图",
     "B": "折线形膜蛋白",
     "C": "通道及转运蛋白",
     "D": "串珠及亚基示意图"
   },
+  "pending_counts": {
+    "A": 25,
+    "B": 9,
+    "C": 44,
+    "D": 15
+  },
+  "rule": "Remove independent label badges, basic shapes and standalone connectors. Retain structured drawings and full pathway plates. Keep undecided groups until the user replies.",
+  "next": [
+    "Resolve the 93 pending images using phase 4 review_id codes, independent of prior SBGN group labels.",
+    "Audit Bioicons, EBI and general illustration sources. Preserve full diagrams.",
+    "Expand animal and equipment PNGs; save a new downloadable JSON and pause after each stage."
+  ],
   "decisions": [
     {
       "id": "29ac7569e0abddc3914b",
@@ -18296,12 +18427,5 @@
       "bytes": 8899,
       "decision": "keep"
     }
-  ],
-  "rule": "Remove independent label badges, basic shapes and standalone connectors. Retain structured drawings and full pathway plates. Keep undecided groups until the user replies.",
-  "validation": "All 23373 files, 418 renders, category, source, dimensions and hashes checked locally. 17 unit tests and browser tests passed before interruption. Restored compressed indexes from curation/phase-04-indexes and reconciled retained IDs with base CSV. Verify main against this record before proceeding.",
-  "next": [
-    "Resolve the 93 pending images using phase 4 review_id codes, independent of prior SBGN group labels.",
-    "Audit Bioicons, EBI and general illustration sources. Preserve full diagrams.",
-    "Expand animal and equipment PNGs; save a new downloadable JSON and pause after each stage."
   ]
 }
