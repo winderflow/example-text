@@ -156,7 +156,7 @@
 
 ## 授权证据与使用
 
-逐图图题、章节图注、原始文件SHA及固定提交记录于 [清单CSV](../data/manifest.csv)、[目录JSON](../data/catalog.json)和 `data/source-selections/`。许可全文、前言与图形对应CNXML证据保存于 `licenses/<source>/`。
+逐图图题、章节图注、原始文件SHA及固定提交记录于 [清单CSV](../data/manifest.csv.gz)、[目录JSON](../data/catalog.json.gz)和 `data/source-selections/`。许可全文、前言与图形对应CNXML证据保存于 `licenses/<source>/`。
 
 来源说明：[解剖与生理](OPENSTAX-SOURCE-NOTES.md) · [生物学](OPENSTAX-BIOLOGY-NOTES.md) · [化学](OPENSTAX-CHEMISTRY-NOTES.md) · [微生物](OPENSTAX-MICROBIOLOGY-NOTES.md) · [光学与电子学](OPENSTAX-PHYSICS-NOTES.md)。
 

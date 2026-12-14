@@ -27,4 +27,4 @@ OpenStax原图来自明确按CC BY4.0发布的固定历史提交，逐图保存�
 - [物理化学：原图、章节上下文与排除记录](BULK-PHYSICS-CHEMISTRY-NOTES.md)
 - [Reactome与CPM：SVG和透明仪器图核验](BULK-SVG-NOTES.md)
 - [许可与署名指南](LICENSES.md) · [PowerPoint使用指南](PPT-GUIDE.md)
-- [全库CSV清单](../data/manifest.csv) · [原始目录JSON](../data/catalog.json)
+- [全库CSV清单](../data/manifest.csv.gz) · [原始目录JSON](../data/catalog.json.gz)

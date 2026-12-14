@@ -4,13 +4,19 @@
 
 首批检索：2026-11-02；PPT质量整理：2026-11-03；最近整理：2026-12-14。素材原始字节保持不变，逐图保存作者、许可证、固定版本来源及 SHA-256。**本库没有统一的素材许可证**；详见 [许可与署名指南](docs/LICENSES.md)。
 
+## 第四阶段清理记录
+
+已移除 1,659 张过于简单的独立配图，包括 42 张 SBGN 符号及示例、66 张 SBOL 符号和 1,551 张 Reactome 图标。Reactome 的 255 张完整通路图全部保留。另有 93 张简图暂时保留，可按编号查看。
+
+[查看待选图片](docs/curation/phase-04-review.md) · [逐图判断和文件清单](docs/curation/2026-12-14-phase-04.json)
+
 ## 浏览与下载
 
 - **[31 张透明科研 PNG，按用途或画风下载](illustrations/README.md)**。实验动物、注射与灌胃器材、食品工厂设备、实验仪器及计算机硬件，另有卷积与方向特征提取例图。支持工程线稿、写实 CGI、写实动物插画、科研插画、扁平插画和算法原理图。
 
-- **[最新新增2,044张：按用途、学科和来源下载](docs/MORE-OPEN-ART-2026-11-06.md)**：1,924个SVG，重点补充实验电子器件、机械/FEM、SBGN、神经心理及彩色科研交流图形。
+- **[11 月 6 日入库，现存 2,002 张：按用途、学科和来源下载](docs/MORE-OPEN-ART-2026-11-06.md)**：其中 1,882 个 SVG，重点补充实验电子器件、机械/FEM、SBGN、神经心理及彩色科研交流图形。
 
-- **[最新新增3,586张：按用途、学科和来源下载](docs/MORE-OPEN-ART-2026-11-05.md)**：含2,485张SVG；完整通路、基因线路、解剖轮廓、天文、统计、数学、物理和显微光学。
+- **[11 月 5 日入库，现存 3,520 张：按用途、学科和来源下载](docs/MORE-OPEN-ART-2026-11-05.md)**：含 2,419 张 SVG；完整通路、基因线路、解剖轮廓、天文、统计、数学、物理和显微光学。
 
 - **[本批新增2,854张：按学科与来源下载](docs/BULK-OPEN-ART-2026-11-04.md)**：生命科学1,055张、物理化学1,698张、完整通路SVG91张、实验仪器透明PNG10张。
 
@@ -73,7 +79,7 @@
 | [OpenStax 大学物理开放插画](https://github.com/openstax/osbooks-university-physics-bundle) | 科研专题 | 499 | CC-BY-4.0 | 固定CC BY4快照中的力学、电路、电磁学、波动及现代物理原图；保留实际尺寸和章节证据。 |
 | [CPM LabIcons 实验室仪器插画](https://github.com/Center-for-Proteomics-and-Metabolomics/LabIcons) | 科研专题 | 10 | CC-BY-4.0 | 质谱仪、色谱设备、离心机与耗材透明PNG原图；逐图保留作者和ORCID署名。 |
 | [WikiPathways 完整通路图](https://github.com/wikipathways/wikipathways-assets) | 科研专题 | 2,219 | CC0-1.0 | 官方approved-GPML下游完整SVG通路图；逐图保留物种、作者、版本和固定JSON元数据地址。 |
-| [SBOL Visual 合成生物学图形](https://github.com/SynBioDex/SBOL-visual) | 科研专题 | 11 | CC0-1.0 / CC-BY-4.0 | 基因序列功能、分子与相互作用标准符号及基因线路示例；不收已弃用图形和尺寸规范图板。 |
+| [SBOL Visual 合成生物学图形](https://github.com/SynBioDex/SBOL-visual) | 科研专题 | 11 | CC-BY-4.0 | 7 张组合示例和 4 张标准符号总览。 |
 | [OpenStax 护理与药理历史开放插画](https://github.com/openstax/osbooks-nursing-external-bundle) | 科研专题 | 64 | CC-BY-4.0 | 历史CC BY4固定版本中的药理、营养与公共卫生原图；逐图排查第三方图片及已收教材改编。 |
 | [EMBL-EBI Anatomogram 解剖轮廓](https://github.com/ebi-gene-expression-group/anatomogram) | 科研专题 | 31 | CC-BY-4.0 | 人体、脑、模式动物与植物原始SVG；灰色轮廓及隐藏器官高亮层保持原样。 |
 | [OpenStax 天文学历史开放插画](https://github.com/openstax/osbooks-astronomy) | 科研专题 | 119 | CC-BY-4.0 | 历史CC BY4固定版本中的天球、行星、恒星及宇宙学示意图；按真实标准像素尺寸收录。 |
@@ -90,7 +96,7 @@
 | [Fluent 科研彩色插图选集](https://github.com/microsoft/fluentui-emoji) | 通用绘图符号 | 443 | MIT | Microsoft彩色SVG科研交流图形；每主题仅Color默认版本，不重复Flat、3D或肤色变体。 |
 | [Fritzing 实验电子器件插图](https://github.com/fritzing/fritzing-parts) | 科研专题 | 708 | CC-BY-SA-3.0 | 传感器、实验板、控制器、电机、显示、供电与电子元件原始breadboard-view SVG；保留器件作者及FZP证据。 |
 | [FreeCAD 专业工程科学图形](https://github.com/FreeCAD/FreeCAD) | 科研专题 | 269 | 逐图 LGPL-2.1-or-later / CC-BY-SA-4.0 | 机械、有限元、流体、机器人、测量与参数化几何SVG；保留逐图作者和原LGPL2+声明，明确本次版本选择。 |
-| [SBGN 生物过程标准图形](https://github.com/sbgn/sbgn.github.io) | 科研专题 | 6 | CC0-1.0 | 生物过程符号、规范示例、参考图板和iNOS通路SVG；保留原始标注及规范版本。 |
+| [SBGN 生物过程标准图形](https://github.com/sbgn/sbgn.github.io) | 科研专题 | 6 | CC0-1.0 | 保留 3 张参考图板、2 张分类关系图和 1 张完整的 iNOS 通路图。 |
 | [Biodraw 生物学参数化示意图](https://github.com/deangeckt/biodraw) | 科研专题 | 49 | MIT | 上游已发布的细胞、神经元、微生物、动物及实验仪器PNG；是参数化示意图，未重新生成或放大。 |
 | [OpenStax 心理与神经科学历史开放图](https://github.com/openstax/osbooks-psychology) | 科研专题 | 59 | CC-BY-4.0 | 固定历史CC BY4版本中的脑、神经、感知、学习和科研方法示意图，逐图排除第三方图像。 |
 | [Ratpack 实验鼠与行为图形](https://github.com/eackermann/ratpack) | 科研专题 | 12 | MIT | 为出版物和研究插画绘制的实验鼠及行为场景SVG，保留原作及嵌入组件，不重复总览图板或PNG版本。 |
@@ -99,7 +105,9 @@
 
 Bioicons 子集中含 **1,374 个署名 Servier**、**630 个署名 DBCLS** 的文件；这是通过 Bioicons 取得的具体历史素材，不是对 Servier / Togo 当前官网的全站镜像或完整性声明。上游原始说明、完整许可及元数据见 [licenses/](licenses/)。
 
-部分来源只选择科研相关主题：不把全站通用、娱乐或品牌图标计为全库下载。Reactome 遵循上游 `skip=true` 标记；不收录解析失败、活动脚本或依赖缺失外部图片的 SVG；只允许经逐图哈希核验的静态HTML标签及普通署名链接。具体排除文件和原因见 [excluded.json](data/excluded.json)；它只记录候选集的技术及明确许可筛选，不枚举所有未选中的主题。
+部分来源只选择科研相关主题：不把全站通用、娱乐或品牌图标计为全库下载。Reactome 遵循上游 `skip=true` 标记；不收录解析失败、活动脚本或依赖缺失外部图片的 SVG；只允许经逐图哈希核验的静态HTML标签及普通署名链接。具体排除文件和原因见 [excluded.json](data/excluded.json)；其中也包含本轮移除的 Reactome 图标。[复导入排除表](data/curation-reactome.json)按来源路径和内容哈希匹配。
+
+以下按日期列出的新增数量与总量为各次入库时的历史记录，当前总数见页首。
 
 ## 2026-11-03 扩展
 
@@ -148,7 +156,7 @@ Bioicons 子集中含 **1,374 个署名 Servier**、**630 个署名 DBCLS** 的�
 
 ## 2026-11-06 新增10个来源、2,044张原图
 
-本批新增2,044张、80,697,219字节（77.0 MiB）的原图，现有25,032张、55个来源；其中新增1,924个SVG、26张原生高清位图、94张标准尺寸位图。原有22,988张原件、418张兼容PNG及72图PPT均保留。
+本批新增2,044张、80,697,219字节（77.0 MiB）的原图，当时共有25,032张、55个来源；其中新增1,924个SVG、26张原生高清位图、94张标准尺寸位图。原有22,988张原件、418张兼容PNG及72图PPT均保留。
 
 重点增加Fritzing的708张传感器/电子器件图、FreeCAD的269张机械/FEM/流体/测量图、SBGN的48张生物过程标准图、133张生物/神经/心理原图，以及Noto和Fluent合计886张科研交流彩色SVG。两套彩色图属于支持性对象图形，专业机制图与标准规范单独标明用途，不将风格化器官当作解剖依据。
 

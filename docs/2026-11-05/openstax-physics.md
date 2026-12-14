@@ -6,7 +6,7 @@
 
 固定版本：[1297afa141b898d35c40be2823076f690c238371](https://github.com/openstax/osbooks-physics/tree/1297afa141b898d35c40be2823076f690c238371)。许可概览：CC-BY-4.0；使用时请保留逐图作者、原作品链接和具体许可。
 
-标准尺寸位图适合PPT中的小幅示意图，放大前请核对实际宽高；SVG可按需要放大。完整署名保存在[全库清单](../../data/manifest.csv)。
+标准尺寸位图适合PPT中的小幅示意图，放大前请核对实际宽高；SVG可按需要放大。完整署名保存在[全库清单](../../data/manifest.csv.gz)。
 
 ## 预览
 

@@ -6,7 +6,7 @@
 
 固定版本：[003cefdd67918e8317e9753312ec3327d78f5d1f](https://github.com/gravitystorm/openstreetmap-carto/tree/003cefdd67918e8317e9753312ec3327d78f5d1f)。许可概览：CC0-1.0；使用时请保留逐图作者、原作品链接和具体许可。
 
-标准尺寸位图适合PPT中的小幅示意图，放大前请核对实际宽高；SVG可按需要放大。完整署名保存在[全库清单](../../data/manifest.csv)。
+标准尺寸位图适合PPT中的小幅示意图，放大前请核对实际宽高；SVG可按需要放大。完整署名保存在[全库清单](../../data/manifest.csv.gz)。
 
 ## 预览
 

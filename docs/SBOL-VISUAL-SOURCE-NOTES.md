@@ -1,5 +1,7 @@
 # SBOL Visual 合成生物学图形核验（2026-11-05）
 
+> 2026-12-14 复核结果。现存 7 张组合示例和 4 张总览，均按 CC BY 4.0 署名。独立符号 66 张已移除。下文保留最初入库时的核验记录。
+
 官方来源为 [SynBioDex/SBOL-visual](https://github.com/SynBioDex/SBOL-visual)，本轮固定提交 [`f6b2f53a22105c768d376ecf68d67cc7f4516115`](https://github.com/SynBioDex/SBOL-visual/tree/f6b2f53a22105c768d376ecf68d67cc7f4516115)。这些是用于表示遗传设计、核酸特征、分子物种和相互作用的标准化科研符号，不是解剖器官插画。
 
 ## 图形许可与分类

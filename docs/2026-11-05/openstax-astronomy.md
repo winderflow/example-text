@@ -6,7 +6,7 @@
 
 固定版本：[63157f370b09c06a4cc12832384aaaf4de1ced3b](https://github.com/openstax/osbooks-astronomy/tree/63157f370b09c06a4cc12832384aaaf4de1ced3b)。许可概览：CC-BY-4.0；使用时请保留逐图作者、原作品链接和具体许可。
 
-标准尺寸位图适合PPT中的小幅示意图，放大前请核对实际宽高；SVG可按需要放大。完整署名保存在[全库清单](../../data/manifest.csv)。
+标准尺寸位图适合PPT中的小幅示意图，放大前请核对实际宽高；SVG可按需要放大。完整署名保存在[全库清单](../../data/manifest.csv.gz)。
 
 ## 预览
 

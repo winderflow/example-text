@@ -1,6 +1,6 @@
 # 专题素材扩展核验（2026-11-03）
 
-本轮优先补充具有学科用途的独立来源，重点为电路绘图、地质填充纹理、地质制图、水文工程和地震微区划。以下数量为固定提交中的原始候选文件数；实际入库还要通过 SVG 格式、外部引用和活动内容检查，以 `data/catalog.json` 为准。
+本轮优先补充具有学科用途的独立来源，重点为电路绘图、地质填充纹理、地质制图、水文工程和地震微区划。以下数量为固定提交中的原始候选文件数；实际入库还要通过 SVG 格式、外部引用和活动内容检查，以 `data/catalog.json.gz` 为准。
 
 ## 实际合并结果
 
@@ -41,7 +41,7 @@ FGDC 图案是具有 `viewBox` 和可见路径的独立 SVG，不是仅包含 `<
 | IconPark | 根目录 Apache-2.0；`source/icons.json` 给出中文作者、名称、类别和标签 | 选择 Health、Animals、Energy、Industry、Measurement、Weather、Hardware、Charts、Datas、Connect、Components、Graphics、Arrows、Build、Abstract、Travel，排除 Brand；不从元数据重新生成 SVG。 |
 | Carbon Pictograms | `packages/pictograms/README.md` 明确指向仓库根 Apache-2.0；IBM / Carbon contributors | 仅获取该包，按科学、工业、天气和数据相关名称选择 `src/svg`；排除品牌前缀，保留包说明、分类与图案命名元数据。 |
 
-上述各来源的精确提交见 `data/sources.lock.json`，逐图原始链接见 `data/catalog.json` 和 `data/manifest.csv`；完整声明见 `licenses/<source>/`。Carbon 的官方单仓库按 `sparse_paths` 获取所需包，不必拉取其他产品包。
+上述各来源的精确提交见 `data/sources.lock.json`，逐图原始链接见 `data/catalog.json.gz` 和 `data/manifest.csv.gz`；完整声明见 `licenses/<source>/`。Carbon 的官方单仓库按 `sparse_paths` 获取所需包，不必拉取其他产品包。
 
 ## 本轮未导入的候选与原因
 

@@ -6,7 +6,7 @@
 
 固定版本：[b171290fc3937590b673a602a71781ae4afa57fc](https://github.com/wikipathways/wikipathways-assets/tree/b171290fc3937590b673a602a71781ae4afa57fc)。许可概览：CC0-1.0；使用时请保留逐图作者、原作品链接和具体许可。
 
-标准尺寸位图适合PPT中的小幅示意图，放大前请核对实际宽高；SVG可按需要放大。完整署名保存在[全库清单](../../data/manifest.csv)。
+标准尺寸位图适合PPT中的小幅示意图，放大前请核对实际宽高；SVG可按需要放大。完整署名保存在[全库清单](../../data/manifest.csv.gz)。
 
 通路图有44个物种，名称保留物种与WP编号；不同物种不能混作同一人类通路。所有图为独立可缩放SVG，图的revision以本固定版本元数据为准，发表前请核对研究适用性。
 

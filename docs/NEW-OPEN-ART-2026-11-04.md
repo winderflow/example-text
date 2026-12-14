@@ -353,6 +353,6 @@ Organ Systems of the Human Body · OpenStax (Rice University) · CC BY4.0
 
 ## 来源与复用
 
-逐图作者、来源固定提交、许可、原始SHA-256和章节证据见 [目录JSON](../data/catalog.json)、[清单CSV](../data/manifest.csv)及 `licenses/<source>/`。选图清单位于 `data/source-selections/`；原图字节未改写。CC BY图片再分发和用于PPT时保留作者、来源与许可；修改时注明。
+逐图作者、来源固定提交、许可、原始SHA-256和章节证据见 [目录JSON](../data/catalog.json.gz)、[清单CSV](../data/manifest.csv.gz)及 `licenses/<source>/`。选图清单位于 `data/source-selections/`；原图字节未改写。CC BY图片再分发和用于PPT时保留作者、来源与许可；修改时注明。
 
 Wellcome、Commons、RCSB等官网仍受云环境网络策略限制，本轮不将未下载作品计入数量。

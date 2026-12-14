@@ -1,6 +1,6 @@
 # 高清科研图片与 PPT 素材核验（2026-11-03）
 
-本轮按用户指定的 Bioicons、Servier、Togo Picture Gallery、Wellcome、Wikimedia Commons 和 RCSB 方向，优先检查精细科研插画及高清原图。以下首先记录 Bioicons / Servier / Togo 的实测结果；实际入库数量与格式以 `data/catalog.json` 为准，不能把列出网址视为已下载。
+本轮按用户指定的 Bioicons、Servier、Togo Picture Gallery、Wellcome、Wikimedia Commons 和 RCSB 方向，优先检查精细科研插画及高清原图。以下首先记录 Bioicons / Servier / Togo 的实测结果；实际入库数量与格式以 `data/catalog.json.gz` 为准，不能把列出网址视为已下载。
 
 ## Bioicons：恢复此前技术筛选误排的精细原图
 
