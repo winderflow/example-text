@@ -1,0 +1,702 @@
+[
+  {
+    "path": "illustrations/animals/white-mouse.png",
+    "title": "白色小鼠",
+    "group": "实验动物",
+    "style": "写实动物插画",
+    "size": [
+      2304,
+      1714
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "b3544697e8c352df0933",
+    "source_path": "assets/ecology/bioicons/static/icons/cc-by-4.0/Animals/DBCLS/Mouse.svg",
+    "source_title": "Mouse",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Animals/DBCLS/Mouse.svg",
+    "source_sha256": "f79e9a72f1e4fb7d2b4117e25f90eac8dfa9d558c7f382938c83043265190ea3",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": false,
+    "sha256": "8fb69a4376efef26ad12df32786be40cc40f337e6ca050dc25a53d5da2eb0a34",
+    "git_blob": "34ddf4f92b7c4f90d27cc5b254274b57c2c6056d"
+  },
+  {
+    "path": "illustrations/animals/dark-gray-mouse.png",
+    "title": "深灰小鼠",
+    "group": "实验动物",
+    "style": "科研动物插画",
+    "size": [
+      2304,
+      2114
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "0af4b45c91974c73d098",
+    "source_path": "assets/ecology/bioicons/static/icons/cc-by-3.0/Animals/Servier/mouse-darkgray.svg",
+    "source_title": "mouse darkgray",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-3.0/Animals/Servier/mouse-darkgray.svg",
+    "source_sha256": "af0acd58adbe416ae1d29ce608a329e3ed5a7e84bdee63e5a2e194278201d156",
+    "author": "Servier",
+    "license": "CC-BY-3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "embedded_raster": false,
+    "sha256": "5ed9df7dc557b8fce4cd1c4746b363be7cbac4677cdb45e1d880221a72e166e9",
+    "git_blob": "f46270696c9744b6f37a3f4b1927e5316935ca20"
+  },
+  {
+    "path": "illustrations/animals/light-mouse.png",
+    "title": "浅色小鼠",
+    "group": "实验动物",
+    "style": "科研动物插画",
+    "size": [
+      2304,
+      1987
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "c8ece2ca3c793182da72",
+    "source_path": "assets/ecology/bioicons/static/icons/cc-by-3.0/Animals/Servier/mouse-small.svg",
+    "source_title": "mouse small",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-3.0/Animals/Servier/mouse-small.svg",
+    "source_sha256": "b7391cc57b9cd959419a47e46ed55f24d2cc8002747717f3c002cd453b8744e5",
+    "author": "Servier",
+    "license": "CC-BY-3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "embedded_raster": false,
+    "sha256": "79bf3e215335f30145a706f4dc5adc51ab5986b300e9538a9f9040401a0568dd",
+    "git_blob": "77ea68e32fd1f912d5624bbc739fe920a6ac84fa"
+  },
+  {
+    "path": "illustrations/animals/brown-rabbit.png",
+    "title": "棕兔",
+    "group": "实验动物",
+    "style": "科研动物插画",
+    "size": [
+      2304,
+      1854
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "37a40ac413c6ce238672",
+    "source_path": "assets/ecology/bioicons/static/icons/cc-by-3.0/Animals/Servier/rabbit-brown.svg",
+    "source_title": "rabbit brown",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-3.0/Animals/Servier/rabbit-brown.svg",
+    "source_sha256": "32f1d779abdf84fe3ac6e6c9d8fde33ee70233365de548b296ad31ec2fcf9344",
+    "author": "Servier",
+    "license": "CC-BY-3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "embedded_raster": false,
+    "sha256": "699e5e0dbb2af14c02252966f48777e0d9ce4bd37161b2b8f8d74a6de1315b6c",
+    "git_blob": "1d035494417ba59cf47a9442e91d94943dfc6d41"
+  },
+  {
+    "path": "illustrations/animals/plus-closed.png",
+    "title": "高架十字迷宫，闭臂",
+    "group": "行为实验",
+    "style": "行为实验示意图",
+    "size": [
+      2304,
+      2111
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "210cfc6e85c0ed7f3798",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-by-4.0/Procedures/DBCLS/Elevated_Plus_Maze_Test_Mouse_Placed_in_the_Closed_Arm.svg",
+    "source_title": "Elevated Plus Maze Test Mouse Placed in the Closed Arm",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Procedures/DBCLS/Elevated_Plus_Maze_Test_Mouse_Placed_in_the_Closed_Arm.svg",
+    "source_sha256": "e201b180b9d0e6d53f1c4714ba22be120f5eafa07c4d52e3e6151a63e2a4a371",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": true,
+    "sha256": "858e4922d7caa53da3c1a35dd506bc62b58da4198c8ef86b7a766d449388b6cc",
+    "git_blob": "10176728cbbcec9dc8f756538910759dcbd19f12"
+  },
+  {
+    "path": "illustrations/animals/plus-open.png",
+    "title": "高架十字迷宫，开臂",
+    "group": "行为实验",
+    "style": "行为实验示意图",
+    "size": [
+      2304,
+      2111
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "596c75212acb1d52c6a9",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-by-4.0/Procedures/DBCLS/Elevated_Plus_Maze_Test_Mouse_Placed_in_the_Open_Arm.svg",
+    "source_title": "Elevated Plus Maze Test Mouse Placed in the Open Arm",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Procedures/DBCLS/Elevated_Plus_Maze_Test_Mouse_Placed_in_the_Open_Arm.svg",
+    "source_sha256": "fabb461e303c12c07816f35e040551518384bb4fc95adbd3e7a0fade0d0e3930",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": true,
+    "sha256": "f598fa08275958479abf5007b564df21942548bec0fda1797b12d25eaedabc81",
+    "git_blob": "a71007ba872e57b3edd195ac1b9cc38b180e6cc2"
+  },
+  {
+    "path": "illustrations/animals/t-maze-food.png",
+    "title": "T形迷宫，食物臂",
+    "group": "行为实验",
+    "style": "行为实验示意图",
+    "size": [
+      2304,
+      1721
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "b2ee6a58d140c2494e5e",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-by-4.0/Procedures/DBCLS/T_Maze_Test_Mouse_Placed_in_One_Arm_with_Food.svg",
+    "source_title": "T Maze Test Mouse Placed in One Arm with Food",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Procedures/DBCLS/T_Maze_Test_Mouse_Placed_in_One_Arm_with_Food.svg",
+    "source_sha256": "2632ddad754952b7e2d431fa481594dadbc926f4b83c740c8eaea32ed6495fa1",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": true,
+    "sha256": "cb52d59a35201fddfb3a3d934935389cb8810bbddac70d0311389c75822eb73b",
+    "git_blob": "5523e8c9ed2d86e0f710542cc7ce2c408c4bcde4"
+  },
+  {
+    "path": "illustrations/animals/t-maze-start.png",
+    "title": "T形迷宫，起始臂",
+    "group": "行为实验",
+    "style": "行为实验示意图",
+    "size": [
+      2304,
+      1721
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "478f1a7e00562497cb8a",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-by-4.0/Procedures/DBCLS/T_Maze_Test_Mouse_Placed_in_the_Start_Arm.svg",
+    "source_title": "T Maze Test Mouse Placed in the Start Arm",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Procedures/DBCLS/T_Maze_Test_Mouse_Placed_in_the_Start_Arm.svg",
+    "source_sha256": "bc67602ee44b96beed6a4b294b15c9e8a8a8d0e6355def262c60780dc906e059",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": true,
+    "sha256": "35efaf174970dc0241659a62e729a0427c444a1b38ce7742d3bba2d11853ed9a",
+    "git_blob": "ee9ec4db8f9a013189dc3fd7ec28958a7fa90f22"
+  },
+  {
+    "path": "illustrations/equipment/probe-sonicator.png",
+    "title": "探头式超声仪",
+    "group": "样品处理",
+    "style": "科研插画",
+    "size": [
+      2197,
+      2400
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "54f64ee54dc2ddcba54e",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-0/Lab_apparatus/KeHan/sonicator.svg",
+    "source_title": "sonicator",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-0/Lab_apparatus/KeHan/sonicator.svg",
+    "source_sha256": "6a5d38fc19754d7c21b400d0643d61029e9435d50f89947911e340b7eae90335",
+    "author": "KeHan",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "embedded_raster": false,
+    "sha256": "79437ae59f768f897f1f3ba86e0729381d8da55fcaba40aeddd4cd833a075242",
+    "git_blob": "2073acaf5843696d1eea9318e035c0e9d8f54fa6"
+  },
+  {
+    "path": "illustrations/equipment/water-bath.png",
+    "title": "恒温水浴锅",
+    "group": "样品处理",
+    "style": "科研插画",
+    "size": [
+      2305,
+      2400
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "1a7c1d47e3410ad27334",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-0/Lab_apparatus/KeHan/water_bath.svg",
+    "source_title": "water bath",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-0/Lab_apparatus/KeHan/water_bath.svg",
+    "source_sha256": "cebd4a555c5ec9e79d98c066ef1537f01a77ee856004e49eaad7e2ccdeef6c0c",
+    "author": "KeHan",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "embedded_raster": false,
+    "sha256": "4a176611c172582c95e92cdfa276f2ea32d61be57b6c12dfa07037eca8f9fea3",
+    "git_blob": "95096806ed64a1980a319664a4657364bd4e8399"
+  },
+  {
+    "path": "illustrations/equipment/magnetic-stirrer.png",
+    "title": "磁力搅拌器",
+    "group": "样品处理",
+    "style": "科研插画",
+    "size": [
+      2400,
+      1968
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "f1821926a9b2330307e3",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-by-3.0/Lab_apparatus/Servier/magnet-stirringplate.svg",
+    "source_title": "magnet stirringplate",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-3.0/Lab_apparatus/Servier/magnet-stirringplate.svg",
+    "source_sha256": "abfbfdd2aeb8cbd0148491024b6317adeee6cfc2e0a5dffd6444dd21619fada0",
+    "author": "Servier",
+    "license": "CC-BY-3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "embedded_raster": false,
+    "sha256": "f69cdb10afc1b2e114ac86cbd459c84b45faf0c41e5cc29d12065023a4c98f41",
+    "git_blob": "c20a9a86f6f491f484be411dc4a08a510d8c1e20"
+  },
+  {
+    "path": "illustrations/equipment/orbital-shaker.png",
+    "title": "实验室摇床",
+    "group": "样品处理",
+    "style": "科研插画",
+    "size": [
+      2400,
+      2192
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "6c69c25c734af9a5ca5d",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/shaker.svg",
+    "source_title": "shaker",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/shaker.svg",
+    "source_sha256": "07f5d57178a97d4c8d188d636c251b117deb48776974629882fb06c5be8b5a51",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": false,
+    "sha256": "7569aaf8ac695cdf8f5f62cd273846bd906395f213fa9b5a50aa3ae0520f0ff1",
+    "git_blob": "c9fd5e64839b9067ec0ada43acdbd430fe65bc34"
+  },
+  {
+    "path": "illustrations/equipment/clean-bench.png",
+    "title": "洁净工作台",
+    "group": "实验室设备",
+    "style": "科研插画",
+    "size": [
+      1851,
+      2400
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "3bee450fc2469ed6c357",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/cleanbench.svg",
+    "source_title": "cleanbench",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/cleanbench.svg",
+    "source_sha256": "4609303d8ec26ec2fbbb1e9acd88af044af97eead1e9c03d165801a73ca42c0e",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": false,
+    "sha256": "ba9ef37097a5f8ad5f40f4e22c9c5c30d71540b72f56656f13b6ee4831ed988b",
+    "git_blob": "aa92fc116a13acd152728f10a0dc65bda4eb87ea"
+  },
+  {
+    "path": "illustrations/equipment/autoclave.png",
+    "title": "立式高压蒸汽灭菌器",
+    "group": "实验室设备",
+    "style": "科研插画",
+    "size": [
+      1263,
+      2400
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "a1f4abddd85747f9d6b6",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/autoclave.svg",
+    "source_title": "autoclave",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/autoclave.svg",
+    "source_sha256": "4256cd5f7575901b0fe3e9af5ceb2ec452d4fa678956d78b988ff01459700cf6",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": false,
+    "sha256": "e2325d37cf13ae9d4e8666e6ec47a1f6a8e854543f6590224da154ec186ed72c",
+    "git_blob": "95a3ca4bdb970ff14611c45dee104e1fc5d7fe5e"
+  },
+  {
+    "path": "illustrations/equipment/ph-meter.png",
+    "title": "台式pH计",
+    "group": "成分分析",
+    "style": "科研插画",
+    "size": [
+      1979,
+      2400
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "a7d630f9295cedbff541",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/ph-meter.svg",
+    "source_title": "ph meter",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/ph-meter.svg",
+    "source_sha256": "35d802dba6ba3c71590241543cc29dfbcdac3221b832d2c96784345bb8d9e8d5",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": false,
+    "sha256": "7057a084d1b4997f1ebba60d1cf0431c738e4fc08c1552109cdd7636085fd37c",
+    "git_blob": "0c6476e2e8f0cf62c42479eb47441cbc18439dd1"
+  },
+  {
+    "path": "illustrations/equipment/ftir.png",
+    "title": "傅里叶变换红外光谱仪（FTIR）",
+    "group": "成分分析",
+    "style": "彩色技术插图",
+    "size": [
+      2400,
+      1586
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "7574f96b98db3d244b9c",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-0/Lab_apparatus/Sasha_Sundstrom/FTIR-spectrometer.svg",
+    "source_title": "FTIR spectrometer",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-0/Lab_apparatus/Sasha_Sundstrom/FTIR-spectrometer.svg",
+    "source_sha256": "90f5af971799cafe1e770fe73c86cdcf85c7d76d2b1b08f1606449caf7027936",
+    "author": "Sasha_Sundstrom",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "embedded_raster": false,
+    "sha256": "445dd3505a0146a0c794e366763f8182fcd6a23e171a187dd629d747dfb1f367",
+    "git_blob": "7d3bddd776f62991d916f8abeb296dfa2ece5ab2"
+  },
+  {
+    "path": "illustrations/equipment/nmr.png",
+    "title": "核磁共振波谱仪（NMR）",
+    "group": "成分分析",
+    "style": "彩色技术插图",
+    "size": [
+      1464,
+      2400
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "b77b553ed0df882fcd2a",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-0/Lab_apparatus/Sasha_Sundstrom/NMR-spectrometer-2.svg",
+    "source_title": "NMR spectrometer 2",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-0/Lab_apparatus/Sasha_Sundstrom/NMR-spectrometer-2.svg",
+    "source_sha256": "de8991d5124b2913b4ee8a38c39da58e61fb695bb969cd454317cc0c2241253e",
+    "author": "Sasha_Sundstrom",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "embedded_raster": false,
+    "sha256": "ebe86f69c705932d1ca74740e07d9876b992d13d1c6d8dfdc8ce147e212b9b95",
+    "git_blob": "97ac352ea5acd71e3bd8f35e5697439baa044a2f"
+  },
+  {
+    "path": "illustrations/equipment/gas-chromatograph.png",
+    "title": "气相色谱仪（GC）",
+    "group": "成分分析",
+    "style": "彩色技术插图",
+    "size": [
+      1570,
+      2400
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "52bdce764bb10e9612b8",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-0/Lab_apparatus/Sasha_Sundstrom/gas-chromatograph-GC.svg",
+    "source_title": "gas chromatograph GC",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-0/Lab_apparatus/Sasha_Sundstrom/gas-chromatograph-GC.svg",
+    "source_sha256": "ca3ccbb7f7022520f5ddf9b330c351eea3ea28679a4ac83d7730b510ed587117",
+    "author": "Sasha_Sundstrom",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "embedded_raster": false,
+    "sha256": "cd0482a2cea8da493518d38e264e6dcbe7c16ea914beffb19d93748687d883e7",
+    "git_blob": "b4bf33a8cb6bf1968457f6beb77d5ced10264193"
+  },
+  {
+    "path": "illustrations/equipment/protein-chromatography.png",
+    "title": "蛋白纯化层析系统",
+    "group": "分离纯化",
+    "style": "彩色技术插图",
+    "size": [
+      1762,
+      2400
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "bab81cc298430d4d070a",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-0/Lab_apparatus/Simon_Dürr/aekta-pure.svg",
+    "source_title": "aekta pure",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-0/Lab_apparatus/Simon_D%C3%BCrr/aekta-pure.svg",
+    "source_sha256": "aa8250545cacd726229864e8593f152f8c687a647ee698711f3f27efe5af24b8",
+    "author": "Simon_Dürr",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "embedded_raster": false,
+    "sha256": "ec0cf1b49afd755ba92d0bc445768dc6c2e94df21e4e3777f739b536e5b5f308",
+    "git_blob": "46176d77a71199da03f01f5ba01fcdeb1efd2a7d"
+  },
+  {
+    "path": "illustrations/equipment/lc-ms.png",
+    "title": "液相色谱质谱联用仪（LC–MS）",
+    "group": "成分分析",
+    "style": "彩色技术插图",
+    "size": [
+      2400,
+      1210
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "9f05252a560ee54e29cf",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/Liquid_Chromatograph_Mass_Spectrometer.svg",
+    "source_title": "Liquid Chromatograph Mass Spectrometer",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/Liquid_Chromatograph_Mass_Spectrometer.svg",
+    "source_sha256": "bf4d1471e2ac5b75b34da6559727caa22cc9dc73edb044b6d19a3ef09242c3a3",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": false,
+    "sha256": "11240b8f2a965e0dfbf696b17db18b62e970bed252ea44fd016c6ac04badae6d",
+    "git_blob": "fe591e25e377b46eb8a4f7da9cc1ad2724400e1d"
+  },
+  {
+    "path": "illustrations/equipment/confocal.png",
+    "title": "激光扫描共聚焦显微镜",
+    "group": "显微成像",
+    "style": "彩色技术插图",
+    "size": [
+      2156,
+      2400
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "b780905f1a7c37ae0b1f",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/confocal-scanning-laser-microscope-CSLM.svg",
+    "source_title": "confocal scanning laser microscope CSLM",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/confocal-scanning-laser-microscope-CSLM.svg",
+    "source_sha256": "c5258c4d732bbf7abf28a516b1140ccd0b8a1696bc80280bb39480acfb25424a",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": false,
+    "sha256": "1d6c37954c5933f69205411e85c99b07c6a63045bd45d24bfb06ec27a60e2cec",
+    "git_blob": "738a46f249eb99211df32f04f1c66861b5438498"
+  },
+  {
+    "path": "illustrations/equipment/sem.png",
+    "title": "扫描电子显微镜（SEM）",
+    "group": "显微成像",
+    "style": "彩色技术插图",
+    "size": [
+      2400,
+      2058
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "5276c3516d235f285c54",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/scanning-electron-microscope-sem.svg",
+    "source_title": "scanning electron microscope sem",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/scanning-electron-microscope-sem.svg",
+    "source_sha256": "371b7a6dfab1fdff3e121d507c355357f8dd3e46205df9c28a5ff0a665c5e32a",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": false,
+    "sha256": "3e4513e9ae0d9f649c888dd79d125d77add67f6927e1d45451a7f86f00fa0cf1",
+    "git_blob": "81291fd12226655488318a87a0d502fda5da7a41"
+  },
+  {
+    "path": "illustrations/equipment/tem.png",
+    "title": "透射电子显微镜（TEM）",
+    "group": "显微成像",
+    "style": "彩色技术插图",
+    "size": [
+      1945,
+      2400
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "573a16bbe56f2bdf5c98",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/transmission-electron-microscope-tem.svg",
+    "source_title": "transmission electron microscope tem",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/transmission-electron-microscope-tem.svg",
+    "source_sha256": "d6e990a02dc9c706d9dcb2a403fe2e139fd7e93d5fbe0f00df077131a123c782",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": false,
+    "sha256": "f40532fb6d0708baaea0ecc82e22184b4636215184e9c49518e8b071492c14b8",
+    "git_blob": "5b9dd43fb08b449328a9e466ce560548255c777d"
+  },
+  {
+    "path": "illustrations/equipment/pipette-tips.png",
+    "title": "移液器吸头盒",
+    "group": "实验耗材",
+    "style": "科研插画",
+    "size": [
+      2400,
+      1312
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "abde24bdd8eda9dedb85",
+    "source_path": "assets/biomedical/bioicons/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/pipette-tip-box.svg",
+    "source_title": "pipette tip box",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Lab_apparatus/DBCLS/pipette-tip-box.svg",
+    "source_sha256": "6295cc48c69725d978f45a942a2194e710cb00c20f354dbb45acd5661223a470",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": false,
+    "sha256": "bd0f9189aeb0557d8a6564c32fbf852a3a6ae9c17d9b93891ae86ac0bffa9642",
+    "git_blob": "725a0b0ec0127afe84f299d2ba0b08a17ed533df"
+  },
+  {
+    "path": "illustrations/equipment/hard-drive.png",
+    "title": "机械硬盘（HDD）",
+    "group": "计算机硬件",
+    "style": "彩色技术插图",
+    "size": [
+      2400,
+      1782
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "c6341ee5260575789473",
+    "source_path": "assets/computing/bioicons/static/icons/cc-0/Computer_hardware/Simon_Dürr/hdd.svg",
+    "source_title": "hdd",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-0/Computer_hardware/Simon_D%C3%BCrr/hdd.svg",
+    "source_sha256": "d40c81d087a760acecb0bc31e89c1d459c6c1af6ccc41747bfe757de5f834632",
+    "author": "Simon_Dürr",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "embedded_raster": false,
+    "sha256": "27d8f4844df1f8ad2d41cda756c0f19faa9ecc861e03710d55def453dd90922f",
+    "git_blob": "cad2e08f3c5cf9c9731a6b8e7ddaba4afd414d3a"
+  },
+  {
+    "path": "illustrations/equipment/compute-cabinets.png",
+    "title": "高性能计算机柜",
+    "group": "计算机硬件",
+    "style": "彩色技术插图",
+    "size": [
+      2152,
+      2400
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "9f3512ad893f46727124",
+    "source_path": "assets/computing/bioicons/static/icons/cc-0/Computer_hardware/Simon_Dürr/supercomputer.svg",
+    "source_title": "supercomputer",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-0/Computer_hardware/Simon_D%C3%BCrr/supercomputer.svg",
+    "source_sha256": "1a73d2a7662ba7a26ab618fa422855c3d58fa5b85c6d06add36e15610c999c60",
+    "author": "Simon_Dürr",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "embedded_raster": false,
+    "sha256": "f1d3af1ec11ce670b5bd24ce4dc41cfe54f4b015948d904867baf6241dd73f2b",
+    "git_blob": "9774d54e63a7c433c8f8bc8ad70f109a6494834e"
+  },
+  {
+    "path": "illustrations/equipment/rack-server.png",
+    "title": "机架式服务器组",
+    "group": "计算机硬件",
+    "style": "彩色技术插图",
+    "size": [
+      2400,
+      1145
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "233dcdf8c1c6419b376e",
+    "source_path": "assets/computing/bioicons/static/icons/cc-by-4.0/Computer_hardware/DBCLS/Server_rack.svg",
+    "source_title": "Server rack",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Computer_hardware/DBCLS/Server_rack.svg",
+    "source_sha256": "7e7412d2d83bc50c385c84d7d4c4d29bb92bfe37758a18af2daf9ed101061674",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": false,
+    "sha256": "8b9f4194fe6e971361f851a31a1194aa033d3b1a2a2e2136e5241f280344eb39",
+    "git_blob": "0d20799e555934f25914d91d2d370dc08d819323"
+  },
+  {
+    "path": "illustrations/equipment/server-aisle.png",
+    "title": "服务器机房",
+    "group": "计算机硬件",
+    "style": "彩色技术插图",
+    "size": [
+      2400,
+      2008
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_id": "adf4339290c152a35d4c",
+    "source_path": "assets/computing/bioicons/static/icons/cc-by-4.0/Computer_hardware/DBCLS/serverroom.svg",
+    "source_title": "serverroom",
+    "source": "https://github.com/duerrsimon/bioicons/blob/d29e766ea7580b8063c4f47b29e872db40a4d979/static/icons/cc-by-4.0/Computer_hardware/DBCLS/serverroom.svg",
+    "source_sha256": "e1ab9fec0d6938ecf641eac7ced8610462908be6302372347ad9eacc68f2a351",
+    "author": "DBCLS",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "embedded_raster": false,
+    "sha256": "031170e9970e35ea8cbaa706bc1f5160825665bbd84e514775e3034afd70f443",
+    "git_blob": "e4a95af476785cb791d6c77aeebcc8721190d15f"
+  }
+]
