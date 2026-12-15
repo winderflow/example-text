@@ -1,8 +1,18 @@
 # 科研绘图开放素材库
 
-为论文示意图、实验流程图、科研海报和课件整理的开放素材库。现有 **23,373 张原始图片，来自55个上游仓库**：19,176个SVG、3,233张JPEG和964张原始PNG。另保留418张长边2400像素的PNG兼容版本，以及72图、20页的PowerPoint素材板；格式转换不重复计为新图片。
+为论文示意图、实验流程图、科研海报和课件整理的开放素材库。现有 **23,217 张原始图片，来自55个上游仓库**：19,020个SVG、3,233张JPEG和964张原始PNG。另保留418张长边2400像素的PNG兼容版本，以及72图、20页的PowerPoint素材板；格式转换不重复计为新图片。
 
-首批检索：2026-11-02；PPT质量整理：2026-11-03；最近整理：2026-12-14。素材原始字节保持不变，逐图保存作者、许可证、固定版本来源及 SHA-256。**本库没有统一的素材许可证**；详见 [许可与署名指南](docs/LICENSES.md)。
+首批检索：2026-11-02；PPT质量整理：2026-11-03；最近整理：2026-12-16。素材原始字节保持不变，逐图保存作者、许可证、固定版本来源及 SHA-256。**本库没有统一的素材许可证**；详见 [许可与署名指南](docs/LICENSES.md)。
+
+## 第五阶段 · 实验动物、仪器与计算机硬件
+
+**[下载 28 张透明 PNG 和署名表](downloads/phase-05-png.zip?raw=true)**　·　[预览动物与迷宫](illustrations/animals/README.md)　·　[预览仪器与硬件](illustrations/equipment/README.md)
+
+解压后打开 `index.html`，可按用途、画风、中文名或英文名离线找图，也可切换深色背景检查透明边缘。这 28 张图从已收录的 Bioicons 原件导出，单独计入精选 PNG。
+
+本次检查 999 张图片，移除 156 张独立箭头、字母标签和简易几何图。另有 49 张受体、酶和蛋白简图保留待选。前五阶段合计移除 1,815 张图。
+
+[预览本轮待选图 E–G](docs/curation/phase-05-review.md) · [查看 999 张逐图记录](docs/curation/phase-05-decisions.json) · [下载第五阶段交接记录](docs/curation/2026-12-16-phase-05.json?raw=true)
 
 ## 第四阶段清理记录
 
@@ -12,7 +22,7 @@
 
 ## 浏览与下载
 
-- **[31 张透明科研 PNG，按用途或画风下载](illustrations/README.md)**。实验动物、注射与灌胃器材、食品工厂设备、实验仪器及计算机硬件，另有卷积与方向特征提取例图。支持工程线稿、写实 CGI、写实动物插画、科研插画、扁平插画和算法原理图。
+- **[59 张透明科研 PNG，按用途或画风下载](illustrations/README.md)**。实验动物、注射与灌胃器材、食品工厂设备、实验仪器及计算机硬件，另有卷积与方向特征提取例图。支持工程线稿、写实 CGI、写实动物插画、科研插画、彩色技术插图、行为实验示意图、扁平插画和算法原理图。
 
 - **[11 月 6 日入库，现存 2,002 张：按用途、学科和来源下载](docs/MORE-OPEN-ART-2026-11-06.md)**：其中 1,882 个 SVG，重点补充实验电子器件、机械/FEM、SBGN、神经心理及彩色科研交流图形。
 
@@ -35,22 +45,22 @@
 
 | 学科分类 | 原图文件数 |
 | --- | ---: |
-| [生物医学](assets/biomedical/) | 9,258 |
-| [化学与分子](assets/chemistry/) | 1,278 |
+| [生物医学](assets/biomedical/) | 9,148 |
+| [化学与分子](assets/chemistry/) | 1,274 |
 | [生态与物种](assets/ecology/) | 1,610 |
 | [地理、气象与空间](assets/earth-space/) | 3,729 |
 | [工程与物理](assets/engineering/) | 3,625 |
 | [计算与数据流程](assets/computing/) | 3,435 |
-| [科研交流与通用](assets/general/) | 438 |
+| [科研交流与通用](assets/general/) | 396 |
 
 ## 已下载来源
 
 | 素材库 | 类型 | 原图文件数 | 许可概览 | 收录范围 |
 | --- | --- | ---: | --- | --- |
-| [Bioicons（含 Servier / Togo）](https://github.com/duerrsimon/bioicons) | 科研专题 | 2,819 | 逐图授权 | 生物、医学、植物、实验器材；含经 Bioicons 分发的 Servier 与 DBCLS 素材，保留其历史逐图许可。 |
+| [Bioicons（含 Servier / Togo）](https://github.com/duerrsimon/bioicons) | 科研专题 | 2,709 | 逐图授权 | 生物、医学、植物、实验器材；含经 Bioicons 分发的 Servier 与 DBCLS 素材，保留其历史逐图许可。 |
 | [ID & Immunology Icons](https://github.com/apsmunro/bioicons-id) | 科研专题 | 347 | CC0-1.0 | 病原体、免疫细胞、器官与感染传播，含彩色和单色版本。 |
 | [Reactome Illustrations](https://github.com/reactome/reactome_illustrations) | 科研专题 | 961 | Apache-2.0 | Reactome 官方蛋白、细胞、组织和通路组件，以及完整生物通路插画；图标保留原始 XML 元数据。 |
-| [EMBL-EBI Science Icons](https://github.com/ebiwd/EBI-Icon-fonts) | 科研专题 | 80 | CC-BY-SA-4.0 | 仅选 chemistry、conceptual、species 科学符号，不含第三方品牌和通用字库。 |
+| [EMBL-EBI Science Icons](https://github.com/ebiwd/EBI-Icon-fonts) | 科研专题 | 76 | CC-BY-SA-4.0 | 保留 conceptual 和 species 科学符号，不含第三方品牌和通用字库。 |
 | [Health Icons](https://github.com/resolvetosavelives/healthicons) | 科研专题 | 2,128 | CC0-1.0 | 公共卫生、症状、医疗设备、人体与医疗服务图标，保留上游样式。 |
 | [OpenMoji 科研选集](https://github.com/hfg-gmuend/openmoji) | 通用绘图符号 | 419 | CC-BY-SA-4.0 | 动物、植物、地理天气、科学与技术主题彩色符号；逐图作者信息。 |
 | [Maki](https://github.com/mapbox/maki) | 科研专题 | 215 | CC0-1.0 | 地图兴趣点、自然环境、基础设施图标。 |
@@ -61,10 +71,10 @@
 | [Equinor Engineering Symbols](https://github.com/equinor/engineering-symbols) | 科研专题 | 55 | MIT | 工业过程与工程设备的标准化 SVG 符号，保留原始编号。 |
 | [Inkscape Circuit Symbols](https://github.com/keikawa/InkscapeCircuitSymbols) | 科研专题 | 1 | MIT | 整张电路符号 SVG 图板；在 Inkscape 内打开后选取所需元件。 |
 | [Scienceicons 开放科学选集](https://github.com/continuous-foundation/scienceicons) | 通用绘图符号 | 3 | MIT | 开放获取及科研交流基础符号；不收录第三方品牌。 |
-| [Lucide 科研符号选集](https://github.com/lucide-icons/lucide) | 通用绘图符号 | 659 | ISC / MIT | 科研仪器、医学、生态、计算与流程符号；继承 Feather 的图标保留 MIT 条件。 |
+| [Lucide 科研符号选集](https://github.com/lucide-icons/lucide) | 通用绘图符号 | 647 | ISC / MIT | 科研仪器、医学、生态、计算与流程符号；继承 Feather 的图标保留 MIT 条件。 |
 | [Font Awesome Free 科研选集](https://github.com/FortAwesome/Font-Awesome) | 通用绘图符号 | 447 | CC-BY-4.0 | 选择非品牌的科学、仪器、医学、工程与数据图标；排除同名别名重复文件。 |
 | [Bootstrap 科研符号选集](https://github.com/twbs/icons) | 通用绘图符号 | 573 | MIT | 实验、医疗、环境、计算设备、数据和流程符号。 |
-| [IconPark 科研与工程选集](https://github.com/bytedance/IconPark) | 通用绘图符号 | 1,015 | Apache-2.0 | 包含上游中文名称、作者和标签的医学、动植物、能源、工业、测量、硬件与数据符号。 |
+| [IconPark 科研与工程选集](https://github.com/bytedance/IconPark) | 通用绘图符号 | 985 | Apache-2.0 | 包含上游中文名称、作者和标签的医学、动植物、能源、工业、测量、硬件与数据符号。 |
 | [Carbon 科研与工业插图选集](https://github.com/carbon-design-system/carbon) | 通用绘图符号 | 348 | Apache-2.0 | IBM Carbon 的科学、气候、工业、设备和数据概念插图；排除品牌标识。 |
 | [Electrical Symbol Library](https://github.com/basverdoes/ElectricalSymbolLibrary) | 科研专题 | 74 | CC0-1.0 | 仅收 src/symbols 独立电气符号；其余文件的非商业许可不用于这些单图。 |
 | [Electricalsymbols 工业电气符号](https://github.com/chille/electricalsymbols) | 科研专题 | 32 | CC-BY-SA-3.0 | IEC 工业电气元件、开关、保护、传感器和电机；排除空白文档模板。 |
@@ -103,9 +113,9 @@
 | [NeuroML 神经模型结构图](https://github.com/NeuroML/Documentation) | 科研专题 | 7 | CC-BY-4.0 | 神经网络模型、结构摘要与仿真流程原图；不收实验结果曲线或软件截图。 |
 | [Neuromatch 神经科学原创插画](https://github.com/NeuromatchAcademy/course-content) | 科研专题 | 6 | CC-BY-4.0 | 课程作者手绘的神经科学方法、因果及概念图；保留画师署名和原生高清尺寸。 |
 
-Bioicons 子集中含 **1,374 个署名 Servier**、**630 个署名 DBCLS** 的文件；这是通过 Bioicons 取得的具体历史素材，不是对 Servier / Togo 当前官网的全站镜像或完整性声明。上游原始说明、完整许可及元数据见 [licenses/](licenses/)。
+Bioicons 子集中含 **1,275 个署名 Servier**、**630 个署名 DBCLS** 的文件；这是通过 Bioicons 取得的具体历史素材，不是对 Servier / Togo 当前官网的全站镜像或完整性声明。上游原始说明、完整许可及元数据见 [licenses/](licenses/)。
 
-部分来源只选择科研相关主题：不把全站通用、娱乐或品牌图标计为全库下载。Reactome 遵循上游 `skip=true` 标记；不收录解析失败、活动脚本或依赖缺失外部图片的 SVG；只允许经逐图哈希核验的静态HTML标签及普通署名链接。具体排除文件和原因见 [excluded.json](data/excluded.json)；其中也包含本轮移除的 Reactome 图标。[复导入排除表](data/curation-reactome.json)按来源路径和内容哈希匹配。
+部分来源只选择科研相关主题：不把全站通用、娱乐或品牌图标计为全库下载。Reactome 遵循上游 `skip=true` 标记；不收录解析失败、活动脚本或依赖缺失外部图片的 SVG；只允许经逐图哈希核验的静态HTML标签及普通署名链接。具体排除文件和原因见 [excluded.json](data/excluded.json)；其中包含已移除的 Reactome 等图标。[第四阶段](data/curation-reactome.json)和[第五阶段](data/curation-phase-05.json)的排除表均按来源路径和内容哈希匹配。
 
 以下按日期列出的新增数量与总量为各次入库时的历史记录，当前总数见页首。
 
