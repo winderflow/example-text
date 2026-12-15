@@ -9383,5 +9383,785 @@
     "source": "reactome",
     "path": "icons/R-ICO-014926.svg",
     "reason": "Standalone text badge, elementary shape or connector; gallery curation 2026-12-14"
+  },
+  {
+    "source": "ebi-icons",
+    "path": "source/chemistry/direction_left.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "ebi-icons",
+    "path": "source/chemistry/direction_reversible.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "ebi-icons",
+    "path": "source/chemistry/direction_right.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "ebi-icons",
+    "path": "source/chemistry/direction_unknown.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Human_physiology/Servier/Veins_32_1.svg",
+    "reason": "只有英文标题，缺少解剖图形"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-right-short.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-up-long.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-down-2.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-g-ul.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-t-ul.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-twosides-horizontal.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-u-ul.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-right-two-start.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-a-ul.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-down.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-45deg-left.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-right-three-start.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-right.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-right-two-ends.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Nucleic_acids/Servier/nucleid-acid-backbone-1.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-11.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-right-three-ends.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-9.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-clockwise-4.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-clockwise-5.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-left-curved-2.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-right-curved-3.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-corner-left-up.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-right-curved-4.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/antibody-ligand-1.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-left-curved-1.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/antibody-ligand-2.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/antibody-ligand-5.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/antibody-ligand-4.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-corner-left-up-2.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-3d-forward.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/antibody-ligand-3.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-2.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-down-3d.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-white.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-7.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-corner-up.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-1.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-13.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-6.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-g-0.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-t-0.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-u-0.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-split-right.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-a-0.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-3.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-split.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-up-3d-2.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-up-3d.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-up-3d-3.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-10.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-half-4.svg",
+    "reason": "只有色块或扇形，缺少结构细节"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Cell_membrane/Servier/emtpycell-quarter-2.svg",
+    "reason": "只有色块或扇形，缺少结构细节"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Cell_membrane/Servier/emtpycell-quarter-1.svg",
+    "reason": "只有色块或扇形，缺少结构细节"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-4.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/hexagon-lightpink.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/hexagon-lightyellow.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/hexagon-orange.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/hexagon-turquoise.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/hexagon-purple.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-5.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-8.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow3d-counterclockwise-1.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-12.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-c-ul.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-short-down.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Nucleic_acids/Servier/nucleid-acid-backbone-2.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-curved-clockwise-1.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-curved-counterclockwise-2.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-curved-counterclockwise-short.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-curved-counterclockwise-3.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Nucleic_acids/Servier/cytosine-ribbon.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Nucleic_acids/Servier/nucleic-acid-backbone-3.svg",
+    "reason": "单条波浪线或弧线"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-half-1.svg",
+    "reason": "只有色块或扇形，缺少结构细节"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-half-3.svg",
+    "reason": "只有色块或扇形，缺少结构细节"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-half-2.svg",
+    "reason": "只有色块或扇形，缺少结构细节"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow3d-clockwise-1.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-down-dotted.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow3d-clockwise-2.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-wavy-right-short.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-zigzag-up.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-red.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-yellow.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-lightgreen.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-gray.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-lightblue.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-purple.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-darkmagenta.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-circular.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-blue.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-curved-clockwise-3.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow3d-clockwise-3.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-0/Nucleic_acids/Simon_Dürr/inorganic-phosphate.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-right-wavy-large.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-c-0.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Nucleic_acids/Servier/thymidine-ribbon.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-green.svg",
+    "reason": "用三角形、六边形或圆点表示配体、离子等"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Nucleic_acids/Servier/uracile-ribbon.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-7.svg",
+    "reason": "只有色块或扇形，缺少结构细节"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-5.svg",
+    "reason": "只有色块或扇形，缺少结构细节"
+  },
+  {
+    "source": "lucide",
+    "path": "icons/chevron-left.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "lucide",
+    "path": "icons/circle-equal.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "lucide",
+    "path": "icons/circle-percent.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "lucide",
+    "path": "icons/circle-slash.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "lucide",
+    "path": "icons/circle-x.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "lucide",
+    "path": "icons/diamond-percent.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "lucide",
+    "path": "icons/percent.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "lucide",
+    "path": "icons/plus.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "lucide",
+    "path": "icons/slash.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "lucide",
+    "path": "icons/square-asterisk.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "lucide",
+    "path": "icons/square-equal.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "lucide",
+    "path": "icons/square-percent.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/association.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/asterisk.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/circles-and-triangles.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/five-ellipses.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/graphic-design-two.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/graphic-design.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/graphic-stitching.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/hexagon-strip.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/misaligned-semicircle.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/multi-circular.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/multi-rectangle.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/multi-triangular-four.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/multi-triangular-three.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/multi-triangular-two.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/multi-triangular.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/oval-love-two.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/oval-love.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/rectangle-x.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/round-mask.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/seo.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/symbol-double-x.svg",
+    "reason": "单独的运算符、斜线或符号徽章"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/texture.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/three-hexagons.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/three-slashes.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/three-triangles.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/triangle-round-rectangle.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/two-ellipses.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/two-semicircles.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/two-triangles-two.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-1.svg",
+    "reason": "只有色块或扇形，缺少结构细节"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-6.svg",
+    "reason": "只有色块或扇形，缺少结构细节"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-oval.svg",
+    "reason": "只有色块或扇形，缺少结构细节"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-squarerounded-portrait.svg",
+    "reason": "只有色块或扇形，缺少结构细节"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-squarerounded.svg",
+    "reason": "只有色块或扇形，缺少结构细节"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-right-striped.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-wavy-right-long.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/General_items/Servier/arrow-wavy-right-medium.svg",
+    "reason": "方向箭头或连接符"
+  },
+  {
+    "source": "bioicons",
+    "path": "static/icons/cc-by-3.0/Nucleic_acids/Servier/adenosine-ribbon.svg",
+    "reason": "只有字母或积木形状，未包含化学结构或序列"
+  },
+  {
+    "source": "iconpark",
+    "path": "source/Abstract/circles-seven.svg",
+    "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
   }
 ]

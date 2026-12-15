@@ -1,0 +1,634 @@
+{
+  "ebi-icons": {
+    "source/chemistry/direction_left.svg": {
+      "sha256": "f8d82ed08a6e54e3658d11b06f5323ef20f5900070a56ecba6d6b7b78caf8192",
+      "reason": "方向箭头或连接符"
+    },
+    "source/chemistry/direction_reversible.svg": {
+      "sha256": "67cd38be05d95686ded7a2c74cbfb2f2c2c06493e7f28f7c23d065c01b288b11",
+      "reason": "方向箭头或连接符"
+    },
+    "source/chemistry/direction_right.svg": {
+      "sha256": "a68cf3e7c27b203e6cf834fd03ae7c3f999dceb49dbdd7015c67786d25976e97",
+      "reason": "方向箭头或连接符"
+    },
+    "source/chemistry/direction_unknown.svg": {
+      "sha256": "7fcd321d0994d4eee23e8408952c6eb5822e9fcc6370ac247fd974f112552584",
+      "reason": "方向箭头或连接符"
+    }
+  },
+  "bioicons": {
+    "static/icons/cc-by-3.0/Human_physiology/Servier/Veins_32_1.svg": {
+      "sha256": "debc2be6b97a50ee47798919aa1398fc5d8088636e3b17e1eaf7695e0172dce1",
+      "reason": "只有英文标题，缺少解剖图形"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-right-short.svg": {
+      "sha256": "5587a0617ad05b141cd6043617d91d64c33b25881d89b62435e7cb57e53edd46",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-up-long.svg": {
+      "sha256": "48ea4bc14cc67f6dbae34dfe9825df0d82e434b10aa34db756020b9aeb68677b",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-down-2.svg": {
+      "sha256": "76cd7a8e41d67aaf5037eceb3cb294952710b4ee248cf32fbff7c4563064889e",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-g-ul.svg": {
+      "sha256": "f8c09c49dbfee75f94505e40c3baab0b77e52c4e5f4074099918381f0d2e2452",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    },
+    "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-t-ul.svg": {
+      "sha256": "6249afc785e4b8bad9f07adfe9207e5c16d920f60c4b75f1d4050840712f5b52",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-twosides-horizontal.svg": {
+      "sha256": "43bc7f96d62b896f949717273b83bcc0b4257708dfc7b46910e33ebbc513bf07",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-u-ul.svg": {
+      "sha256": "307e2a80b21d870c42ad693830722219050546a353183d90403b38038352ae60",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-right-two-start.svg": {
+      "sha256": "74b9116fd318bb317229a01688a9cebee9d41196dc35bee2d079b7594ab08eed",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-a-ul.svg": {
+      "sha256": "b56c8fb00db750f9ae3ef040014e01d81910750aadd800730705b335eb50154a",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-down.svg": {
+      "sha256": "8d3f6e7d1e0c81c0c0562fea248fe0d71f009ff5c57734826e8b632971cfa7ed",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-45deg-left.svg": {
+      "sha256": "dc6d8f6502ec1ae025f549f059d25a239491d9f9cd30d7999ac91205971d0f6f",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-right-three-start.svg": {
+      "sha256": "edcf2a754a8d2b907409c96397558c981fd9648bcbd788925688d6739cdc4f80",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-right.svg": {
+      "sha256": "4222be9a72f7bc705d41a3376ec0ca9aeff578e917ae3e6d7ea67eac95783db2",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-right-two-ends.svg": {
+      "sha256": "822c710b5d08d109f591fbb2825b7098a1073e100258a821b8145ae43f9be3b3",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/Nucleic_acids/Servier/nucleid-acid-backbone-1.svg": {
+      "sha256": "d5c989118912e5e4067124e27a7ee5e2ae60759de8588deafca904c4165fc140",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-11.svg": {
+      "sha256": "4db78a94cd27b82a21a8b100865514efcea51a4e23ef165c6c39f11ea45fccd4",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-right-three-ends.svg": {
+      "sha256": "969e818ecc4df7a33cd96b4ee1aea9bb8efad924a372b66fd4ab0812decf00a6",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-9.svg": {
+      "sha256": "e1727dd93e16c65a8e4182cea8ccfcb90796415ea356a292b11c2e24c65d77a0",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-clockwise-4.svg": {
+      "sha256": "c55435901ffe2abf30906ce944f9087a3c3dce08b7bae08f23afbfc81064c264",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-clockwise-5.svg": {
+      "sha256": "bb40f6180841db751c1b2ed9a8bbc578bd5cfef38a230970ba1b57a21fb1542c",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-left-curved-2.svg": {
+      "sha256": "1ceb8bd1bd1c00c972ea27d6c34d1f94bd7a02b971874836693b9f00656b5cef",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-right-curved-3.svg": {
+      "sha256": "502dfdb8fcb8f66c710f8ac5643c19d5478b03c4652c31c168bd0758438a1655",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-corner-left-up.svg": {
+      "sha256": "12cf0eb4ce5d89c8f6e085322d43ff1aeab26fce60a0d39223cbb422f809463e",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-right-curved-4.svg": {
+      "sha256": "85b581038749283246ba7d621ceea09730b36399af8f82e632a77eb5df2e6c41",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/antibody-ligand-1.svg": {
+      "sha256": "a9fa0c2adf8d4d93eac39984d363ca90c8c330593e95e8fd65ecfec3135fe36b",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-left-curved-1.svg": {
+      "sha256": "9b83cf21ad0ead526bfc1856fc45c1fc9842af32430d2bf24bccd072d9dd0962",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/antibody-ligand-2.svg": {
+      "sha256": "b544de672ff207f3296943dc1b9b439415242bf2654a4860d9f521458104b199",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/antibody-ligand-5.svg": {
+      "sha256": "181ff9de9685bdc0ff3744075343755638acf7673907bc8502526ed1c40667fd",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/antibody-ligand-4.svg": {
+      "sha256": "9a6665e74f59ed0f9fd99d9bc0b0120b58d0f4d87a30b09b1cb68e9ff3acb92c",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-corner-left-up-2.svg": {
+      "sha256": "c426c2021576b628bf5891d3251e5332430a9c56915676175961667373e8658c",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-3d-forward.svg": {
+      "sha256": "5236c354c53634d96323b75b5ccd5d60cdd38c6ddc6cd2baef3def280e96997b",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/antibody-ligand-3.svg": {
+      "sha256": "dde3e57ab6b34860c9b45b50249702ba0c1735963fb93c25e892253bade31749",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-2.svg": {
+      "sha256": "185f68b696f58b9b0bfdc67384305f5584f17d7778f220f34aeacc6c38f5dba9",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-down-3d.svg": {
+      "sha256": "8d05075374babbfbc1953ad5d5284c159077160adde3ab391b21837e30e92aba",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-white.svg": {
+      "sha256": "08cf5ccb1436def490a3531773d0bbe1c489447e905fa614e223f612d637668e",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-7.svg": {
+      "sha256": "c0b871717c07c6380b1276198939444b095b063fb221568ad692a2471bb9c9eb",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-corner-up.svg": {
+      "sha256": "6faf0ba8a54ceb5f1559909a3546a68ace22dfb9b0d1aa915ca7174d3831c669",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-1.svg": {
+      "sha256": "6309c1c5dc79d1e79fc1d640c89ff5cf8f1f329f0bd51a18588120afd6a1e6f1",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-13.svg": {
+      "sha256": "ee77a835bc7c404fc6998867bbb911a6056c21f01e3e640dc5ef6758172d51cb",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-6.svg": {
+      "sha256": "94d1656f7fe09c1f2f780e2655ab8104636bf246ffc3defcfab99659abfc263b",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-g-0.svg": {
+      "sha256": "ec33a61493fcacb506454a6e6ec1ff8a6595b820cf7cea4c9bea57685482e634",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    },
+    "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-t-0.svg": {
+      "sha256": "40e4b36deebc34cd088c2f45aafc459cc7942f6cc451448acd6c7ca79535151b",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    },
+    "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-u-0.svg": {
+      "sha256": "7a66ee7a438fc0a14d6f89849ce816cc2b065429270ff05534c5c07b398ba14a",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-split-right.svg": {
+      "sha256": "da1168620ff4d42625a9e717e75cdf872519e1f4f6c1d91201d49d6fc65feb2b",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-a-0.svg": {
+      "sha256": "542ae635e7b3cf713844e3b022a6314e38e2028dcade12478c7f84f6931a64c8",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-3.svg": {
+      "sha256": "c3b5e5f29a24dcb0385c521b2c35deb6aecfeb730850765c64436c2647b55e19",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-split.svg": {
+      "sha256": "1b0ee2a660e5c67f26aa779e5e6c4bff0db9c2819e0b404b58eb28ab60f1c273",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-up-3d-2.svg": {
+      "sha256": "2e34ac0ec40391e1d1262eb3f78362146ed7265a1e422ed69e33aaf0785582e8",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-up-3d.svg": {
+      "sha256": "39d297ff85e89a15b78bc1dc14d3511c15bbabc36eee7e4d362af1cfb8e905f5",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-up-3d-3.svg": {
+      "sha256": "b8421c43cb2ac123f295294caa6dd4dffc9fba728114d82d7fac50eb4728c207",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-10.svg": {
+      "sha256": "7826088d3981c150188fce4656fd4e459ffd713bc4aea5b5b0206c5b6d6cbc2c",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-half-4.svg": {
+      "sha256": "54629b2713cf4e5df89278911e6151044126e9143ec86e1dfae539be0e7384eb",
+      "reason": "只有色块或扇形，缺少结构细节"
+    },
+    "static/icons/cc-by-3.0/Cell_membrane/Servier/emtpycell-quarter-2.svg": {
+      "sha256": "cc74c020e9179dda45286eac96ef73fd5562969575a06d9fe993d1c58ffdf790",
+      "reason": "只有色块或扇形，缺少结构细节"
+    },
+    "static/icons/cc-by-3.0/Cell_membrane/Servier/emtpycell-quarter-1.svg": {
+      "sha256": "6363fdce64f9f19aa8650c2c2215bec9c32e3913fd82b9f73ac7cd07ed401038",
+      "reason": "只有色块或扇形，缺少结构细节"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-4.svg": {
+      "sha256": "706cb3b361f5f0e9f1d858a467c23879841cdcd426a700f6bd8ad3a9b2970387",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/hexagon-lightpink.svg": {
+      "sha256": "ad32aa64d531c1e33b2ca14548391a382ce0d03a8709565d23fb72f3057281f8",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/hexagon-lightyellow.svg": {
+      "sha256": "2abe8924553e50a0616045537003a9f7bb804465f98a93ea58c2ab53e2a88eca",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/hexagon-orange.svg": {
+      "sha256": "c1bac05b657ce9949b0ee3794663991b2fb6e19e45bf2d2bebd14775b2b836b4",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/hexagon-turquoise.svg": {
+      "sha256": "d47e1214e6d3a1775be6f1be98b413c5b1e94799b9f0c311dec883794a65f314",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/hexagon-purple.svg": {
+      "sha256": "98392fcfd563e5556c4e7e5d23242775c1e6a4cf80ce03094f0d7ce1cc943d89",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-5.svg": {
+      "sha256": "84e629212f3ac07f77d826c9085d5fdde07a1677993ba65d29c05d6d66f4eeca",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-8.svg": {
+      "sha256": "fb48537a36fbf5acaaaef66efeb595c9a0c62db56b7b30aaf6f3446dfdbd2ff8",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow3d-counterclockwise-1.svg": {
+      "sha256": "eaafa496dd10e7a49305c9dab7f098b4d061828234c440a97970c1153b723d12",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/Blood_Immunology/Servier/fibrin-12.svg": {
+      "sha256": "30025e3834f15f5bd210f5c4ad9a46dc0c94a0351946ac422155e7e71d48b828",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-c-ul.svg": {
+      "sha256": "0cc981acbdcf45c2a857b78dcad34a73ef7d7a899fc4c2d1017a65460c87c01b",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-short-down.svg": {
+      "sha256": "27dcdbf1b1b9951c300a35745dccc505930286022f57304a1c3dc7e268f2ebc7",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/Nucleic_acids/Servier/nucleid-acid-backbone-2.svg": {
+      "sha256": "e003de06f20219f1561334cb871b65d1cf1fedcf08a0a80fd6dce9dedb156790",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-curved-clockwise-1.svg": {
+      "sha256": "e738209de33eef453aaa855f2637b1f35c5265a0e6105025cb95c1ceae425f18",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-curved-counterclockwise-2.svg": {
+      "sha256": "22ac8f79de95c831b179881dc8340d00df210921e2985308289eb99635e9bdf4",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-curved-counterclockwise-short.svg": {
+      "sha256": "480a980ec03e470be290f9c3be1e72574ee4a5b8132c88b8f0025fad1abe0e4f",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-curved-counterclockwise-3.svg": {
+      "sha256": "cc7dbb90848e137df1ff1c3771624bb3e59abf35b5e597c9e170114f9713da76",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/Nucleic_acids/Servier/cytosine-ribbon.svg": {
+      "sha256": "c5a64bbdfd0e502c693c4a695cbc54e5ce7b2abd9bdd6f846784585ba9b57295",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    },
+    "static/icons/cc-by-3.0/Nucleic_acids/Servier/nucleic-acid-backbone-3.svg": {
+      "sha256": "ed294d70a66d8753621f5dc9a8bab23f9236c683c3bad9b9e89595f0caaa1f5a",
+      "reason": "单条波浪线或弧线"
+    },
+    "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-half-1.svg": {
+      "sha256": "d5aa207974b7d2bd13c054e0fe63071172c81f8fd64592e590db424a6bc9135e",
+      "reason": "只有色块或扇形，缺少结构细节"
+    },
+    "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-half-3.svg": {
+      "sha256": "bbb74c71815bd627dda4875384d52a4336ed9cabc9cfe7392e4b2af982b6ed25",
+      "reason": "只有色块或扇形，缺少结构细节"
+    },
+    "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-half-2.svg": {
+      "sha256": "1a55c0db646c3221c01fb9490a986131997eb79a8ddba4a7743091a547686b0f",
+      "reason": "只有色块或扇形，缺少结构细节"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow3d-clockwise-1.svg": {
+      "sha256": "fba519d5b40a9e28f2890b42aa11257e27c549379077cdd8d77d5dfcd92cb8f4",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-down-dotted.svg": {
+      "sha256": "13e1c02cbc494e24d7788f4cf7d3a3354eca2241ed37f0a8f48e81617bdb1f87",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow3d-clockwise-2.svg": {
+      "sha256": "b2925dd7197ab6c2bad82e6e560ec8873c3207da97cf49c6e8ec3c3392f2abd8",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-wavy-right-short.svg": {
+      "sha256": "522e631739c5801d630e3f8aab59f5fe97c72e49e902a9d8464e6790eb44db95",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-zigzag-up.svg": {
+      "sha256": "36d4fbf18ce7f09f9412b0477ea5bcfcf11613c736bc09697998e74f839a70b4",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-red.svg": {
+      "sha256": "b2b15cd7e1d3413898b03f3efa62e6e2ea76464a7d9c78ba03a5a22280bfc5be",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-yellow.svg": {
+      "sha256": "ab8bcdada50d3216a92c6426a318beabe93593539abe2289934c41871b207609",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-lightgreen.svg": {
+      "sha256": "e25adfe10faa5e765968c2884a72fc5d6457e021183f759491cb69a0278dcae7",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-gray.svg": {
+      "sha256": "5c710b116e1f516616e5ddf2a1855736d71d8d170bd6022aa71677bc382d8bec",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-lightblue.svg": {
+      "sha256": "37b352b78904bcc6e30ff2773d773c26d0ecf03ed962d9d4ea96b40ee39f7963",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-purple.svg": {
+      "sha256": "2e4cbcd0bbdbddec30aa721e0e1469b626f9f1d08a6b0bb8e3271cf2f8a92e11",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-darkmagenta.svg": {
+      "sha256": "6e896b4c37b3ec3f5b047741e302174afd9fede633e532becf45483929dfeb0d",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-circular.svg": {
+      "sha256": "f6db4dbda006e6f1021623186898ee3c9d39e65414774357736a63e0370b238a",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-blue.svg": {
+      "sha256": "5214596237b4f60670e9ee656e1917692894c38843c5f76d0310a7d1670f53c4",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-curved-clockwise-3.svg": {
+      "sha256": "22fdeb633d08be7a95044c75655ed137135e9731452d068fe1d17c378acf85d7",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow3d-clockwise-3.svg": {
+      "sha256": "6b120fc69c68c613d0d2752e8cf0d9ec863715be4ea3e6f697fb60f94bbc6790",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-0/Nucleic_acids/Simon_Dürr/inorganic-phosphate.svg": {
+      "sha256": "c13682d3fe64d04ab6ecdb77a77da75639a945adb55f7085968c82f783f8b1d5",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-right-wavy-large.svg": {
+      "sha256": "03efe4a2e38a5b17cda0056df0dcdf4a79cfd0bfcd55d203117625dc9afff94d",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-0/Nucleic_acids/Emmett_Leddin/nucleotide-c-0.svg": {
+      "sha256": "1d1ac5e8ef53dabf7b143344f68776bd0c35e5f56a0a936cf5950caf68e2038a",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    },
+    "static/icons/cc-by-3.0/Nucleic_acids/Servier/thymidine-ribbon.svg": {
+      "sha256": "da5685c48cedbbf6f82e0f1db0f2c89a66bf745122d2f4f1ea1bb1d8c19e6310",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    },
+    "static/icons/cc-by-3.0/Receptors_channels/Servier/ions-green.svg": {
+      "sha256": "ee47c8b623f1effab3282ca368985e4cc6d1c85659093804820cff00a9d5e516",
+      "reason": "用三角形、六边形或圆点表示配体、离子等"
+    },
+    "static/icons/cc-by-3.0/Nucleic_acids/Servier/uracile-ribbon.svg": {
+      "sha256": "f3ee491eef4df278a38d4dd62734ffbeecc8ad7f4e1b7ba9b8389cc18d89596a",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    },
+    "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-7.svg": {
+      "sha256": "f2dcd012f56901b27fa5913f22449c6c3d6337158e8c74ca36db7cf0d9653586",
+      "reason": "只有色块或扇形，缺少结构细节"
+    },
+    "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-5.svg": {
+      "sha256": "449077760b3446d8a3cb16863e68717ae17d2a70b0e72d27a5a796bca6050847",
+      "reason": "只有色块或扇形，缺少结构细节"
+    },
+    "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-1.svg": {
+      "sha256": "31d5e64a23e8eb9b0fb7c66c661b59fede4e9847334cc0bb9bd58d54c3fa82ab",
+      "reason": "只有色块或扇形，缺少结构细节"
+    },
+    "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-6.svg": {
+      "sha256": "77b4bf91c1a156784093f824293c5c70fcb57d7c9ec6eed1033a733e722ba29a",
+      "reason": "只有色块或扇形，缺少结构细节"
+    },
+    "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-oval.svg": {
+      "sha256": "3a5c34363ab5ff82740f2eb2961102c0f6da225e0aa2c7ffaf0d59c0d091d465",
+      "reason": "只有色块或扇形，缺少结构细节"
+    },
+    "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-squarerounded-portrait.svg": {
+      "sha256": "36300684c4358465dd9928c738e8d92b759090051ff4d466696de4f830164c80",
+      "reason": "只有色块或扇形，缺少结构细节"
+    },
+    "static/icons/cc-by-3.0/Cell_membrane/Servier/emptycell-squarerounded.svg": {
+      "sha256": "577f6ee9f9dcf672114580db3dd68af5aab53390a0513300a11187b38eb3ed1e",
+      "reason": "只有色块或扇形，缺少结构细节"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-right-striped.svg": {
+      "sha256": "3a0a35432b35aee45736a7c9e25b65f16954cf96b30df11a2b1c78d842d49789",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-wavy-right-long.svg": {
+      "sha256": "59613e7939bc5066dc95ce95e15c4cfb4abacd1888aabfb749e18ab399c03234",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/General_items/Servier/arrow-wavy-right-medium.svg": {
+      "sha256": "3b996e59791dd1e02831859e0da25f008c827ed428266ac24f18b4b238386626",
+      "reason": "方向箭头或连接符"
+    },
+    "static/icons/cc-by-3.0/Nucleic_acids/Servier/adenosine-ribbon.svg": {
+      "sha256": "587f8b5bcee9e12ebc30fd7e3c4ac2a7a3d52e0965d1cb22a001bc832e7c909e",
+      "reason": "只有字母或积木形状，未包含化学结构或序列"
+    }
+  },
+  "lucide": {
+    "icons/chevron-left.svg": {
+      "sha256": "83b0681aa38bf55e9d52a1e4b4cced624abe1fe7678ecafda133a574f1161d93",
+      "reason": "单独的运算符、斜线或符号徽章"
+    },
+    "icons/circle-equal.svg": {
+      "sha256": "7d10de8d0aed569c68ae1a2f8cfe18d42a891cce12096572a98006224f02e0b2",
+      "reason": "单独的运算符、斜线或符号徽章"
+    },
+    "icons/circle-percent.svg": {
+      "sha256": "041fcfb3dde9ae07900d2f4c1b3fd72979060c28a16aba03d30897c4ecf6ee8e",
+      "reason": "单独的运算符、斜线或符号徽章"
+    },
+    "icons/circle-slash.svg": {
+      "sha256": "86bba60e60134a9fe08300401ff9886f07d48bb275860016bbaadd8da9de16b0",
+      "reason": "单独的运算符、斜线或符号徽章"
+    },
+    "icons/circle-x.svg": {
+      "sha256": "bcd8788901e6f29e1b231a81ba5e707d083d06cb4848a28f29407fab4f8e0b64",
+      "reason": "单独的运算符、斜线或符号徽章"
+    },
+    "icons/diamond-percent.svg": {
+      "sha256": "88fb01e3d794b12cc3e99ca0e415cf71bccce8c605ef2899ca2cc1433bab26ac",
+      "reason": "单独的运算符、斜线或符号徽章"
+    },
+    "icons/percent.svg": {
+      "sha256": "580948bc2c69b84380f0d1e628d85227600886e3f1620effb1ae300b750a9dc0",
+      "reason": "单独的运算符、斜线或符号徽章"
+    },
+    "icons/plus.svg": {
+      "sha256": "7f6af73bf1ff6c4bca3f18351c8d1bdec6749c0c2530c4de5da85d520c21df17",
+      "reason": "单独的运算符、斜线或符号徽章"
+    },
+    "icons/slash.svg": {
+      "sha256": "2e8b636164f057c3113b04d36a5bb958f78aff454c4a644642da790ae2addbc8",
+      "reason": "单独的运算符、斜线或符号徽章"
+    },
+    "icons/square-asterisk.svg": {
+      "sha256": "edd5121af27057ca9b4e3603947bc6b3f8682eee0b56b63987e03265c44d9147",
+      "reason": "单独的运算符、斜线或符号徽章"
+    },
+    "icons/square-equal.svg": {
+      "sha256": "307ae6f1b0bd918cdb42b699e67fe387cc4e8e75ceac02962cfd66ae27f79b5f",
+      "reason": "单独的运算符、斜线或符号徽章"
+    },
+    "icons/square-percent.svg": {
+      "sha256": "d79106dde01143df34de9ee5ef8511d8943718f13dd1a408dca20c24506d6501",
+      "reason": "单独的运算符、斜线或符号徽章"
+    }
+  },
+  "iconpark": {
+    "source/Abstract/association.svg": {
+      "sha256": "1cc2a089ecdbb24a775a03bcd524fdb75560e4a71a1a51b6c8c688c16c892e28",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/asterisk.svg": {
+      "sha256": "441fb3de16d114f81155170b41768d1dd7bb6d776940bdf568e060ebf6b8a95a",
+      "reason": "单独的运算符、斜线或符号徽章"
+    },
+    "source/Abstract/circles-and-triangles.svg": {
+      "sha256": "174037e4cbfd709898ad213ab72318666ef072226cb211ea6c912485ab40fc59",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/five-ellipses.svg": {
+      "sha256": "3ec3a2e1e412e1defe2c8db02439a0fd9306b86ff91fa7bc986a2f893aad26bd",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/graphic-design-two.svg": {
+      "sha256": "e364f8ed81b83c84ec5d76af48639abb21951f57c8d947cc577ee058e7b56a82",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/graphic-design.svg": {
+      "sha256": "69c22b06bbbef7b2a095ca8791093ad5ca8c6d76b8afac83c0ff518735a5a19e",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/graphic-stitching.svg": {
+      "sha256": "96749900351e64d5fa24b2fe194805f9d431a4145a9bd09982313dc94997f71b",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/hexagon-strip.svg": {
+      "sha256": "6947b6433d130fbe6689fc9abbff28bf9dc1c6bc0d548954b9e027632ee9ee36",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/misaligned-semicircle.svg": {
+      "sha256": "bcb0c92ae680d99e216b7109318e1e32586710c8ad08e0dd93c91f04e3e55de4",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/multi-circular.svg": {
+      "sha256": "8d81399bfd8cc6ac7ffd04a43aba2c6582e20f570e328fa3cab346be8ee06888",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/multi-rectangle.svg": {
+      "sha256": "88f1c49eb6171cfe8114692f7020cee5321f435901db3f1423e9571c5953edd9",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/multi-triangular-four.svg": {
+      "sha256": "7e02898133fdcfe9cc25302430f66a9581c07e92e1f904b4cdfc14280249ebe2",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/multi-triangular-three.svg": {
+      "sha256": "8643133a08cb8f12d24db84755a06224fcce245b128ce2d903b355337a11075a",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/multi-triangular-two.svg": {
+      "sha256": "57ea2e5bfc088663f29aa9d3af58989004a5973da9425bc79a698bd9607c89e2",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/multi-triangular.svg": {
+      "sha256": "806b297e24bf74bf3b8aed5a1706e74822ea4cca5ed017d0cce78b4d65b107f1",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/oval-love-two.svg": {
+      "sha256": "621dc87d39c851d4f45c7011e5d6fa79200567a5da4f8d0be921c0ff790edba1",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/oval-love.svg": {
+      "sha256": "f331615760f1dd2fac06d7cec46f5e594a41f24a10fcd510d5f365770e6bd402",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/rectangle-x.svg": {
+      "sha256": "edbc1a19dd7c11ec8a1e4d37b9e1bedb9f960d2f5865131fced5bb34944573f4",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/round-mask.svg": {
+      "sha256": "e710a9bea5140a84cc20fbf726c7fdc50767f04956e56eaebcc1a45bea40f656",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/seo.svg": {
+      "sha256": "283b3fd6178d599ac8becbeea7575d995e38fa03a1a052b12c96feb05639141f",
+      "reason": "单独的运算符、斜线或符号徽章"
+    },
+    "source/Abstract/symbol-double-x.svg": {
+      "sha256": "10069057602fa51d4cfa1cdcf1f38f7b320b31cc876f32bac41174dbcf935482",
+      "reason": "单独的运算符、斜线或符号徽章"
+    },
+    "source/Abstract/texture.svg": {
+      "sha256": "d5f69719e22e6c136544fbec9b7513bc173e0a82e39527195280de4306b3e6bb",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/three-hexagons.svg": {
+      "sha256": "7c2367559cddbc8cdcecc1f903d327ab9798c8404b59a307b20eb98d8f985238",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/three-slashes.svg": {
+      "sha256": "804cc2d7db5c9369ce403b92735ce62f70ba0ca2194c6d2e76035aeeff17b21c",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/three-triangles.svg": {
+      "sha256": "17926f58911e3c7647e0889230e0f84ae85ecdb274ba09a85f3d32884fa46ada",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/triangle-round-rectangle.svg": {
+      "sha256": "4323d827e289f2da562694594c3786c0a9bf85480efd1b72d9d17f0dfe741c79",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/two-ellipses.svg": {
+      "sha256": "7c1d6a258b7b241a63c010ccafddf9ba0dfe9918d1e00961fce77baf8bf7d6da",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/two-semicircles.svg": {
+      "sha256": "8d23d61410488f5793ea2209506ed61e4cb0f18072236c85c193542a9314bfa2",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/two-triangles-two.svg": {
+      "sha256": "df07d77991ad4afc8c2180ed882063deb7769bcc61153e3fdd2f99c420afff8a",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    },
+    "source/Abstract/circles-seven.svg": {
+      "sha256": "1bfe4a6b231730929969e3f71627dd2c7ffc5d22082a3873506f3fb0fadee5d6",
+      "reason": "仅由基本几何图形拼接、堆叠或重复组成的装饰符号"
+    }
+  }
+}

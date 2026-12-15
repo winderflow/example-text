@@ -1,0 +1,82 @@
+{
+  "repository": "winderflow/example-text",
+  "branch": "main",
+  "phase": 5,
+  "date": "2026-12-16",
+  "base_commit": "0ecf9b475503a7987a13795c23a021d45a5dd313",
+  "previous": "docs/curation/2026-12-14-phase-04.json",
+  "scope": "全部 438 张科研交流与通用素材，全部 80 张 EBI 科学图标，以及 481 张 Bioicons 仪器、硬件和候选简图。其他类别未全量检查。",
+  "before": 23373,
+  "after": 23217,
+  "reviewed": 999,
+  "removed": 156,
+  "cumulative_removed": 1815,
+  "kept": 794,
+  "kept_pending": 49,
+  "removals_by_source": {
+    "ebi-icons": 4,
+    "bioicons": 110,
+    "lucide": 12,
+    "iconpark": 30
+  },
+  "removals_by_reason": {
+    "方向箭头或连接符": 49,
+    "只有英文标题，缺少解剖图形": 1,
+    "单条波浪线或弧线": 16,
+    "用三角形、六边形或圆点表示配体、离子等": 20,
+    "只有字母或积木形状，未包含化学结构或序列": 15,
+    "只有色块或扇形，缺少结构细节": 13,
+    "单独的运算符、斜线或符号徽章": 15,
+    "仅由基本几何图形拼接、堆叠或重复组成的装饰符号": 27
+  },
+  "original_formats": {
+    "svg": 19020,
+    "jpg": 3225,
+    "png": 964,
+    "jpeg": 8
+  },
+  "source_count": 55,
+  "ppt_png": 418,
+  "decision_ledger": "docs/curation/phase-05-decisions.json",
+  "reimport_exclusions": "data/curation-phase-05.json",
+  "prior_pending": {
+    "A": 25,
+    "B": 9,
+    "C": 44,
+    "D": 15
+  },
+  "new_pending": {
+    "E": 5,
+    "F": 10,
+    "G": 34
+  },
+  "pending_total": 142,
+  "review_pages": [
+    "docs/curation/phase-04-review.md",
+    "docs/curation/phase-05-review.md"
+  ],
+  "curated_png_before": 31,
+  "curated_png_after": 59,
+  "derivatives": 28,
+  "new_upstream_originals": 0,
+  "export_source": "Bioicons",
+  "png_manifest": "illustrations/exports-phase-05.json",
+  "archive": "downloads/phase-05-png.zip",
+  "archive_sha256": "07e5c73f1379db0dbece0893bbd8fde744fcb38b88c435f232f3e4e7323299d0",
+  "archive_bytes": 11008511,
+  "detail": "动物与行为实验 8 张，实验仪器和耗材 16 张，计算机硬件 4 张。四张迷宫图原作含位图。另行展示的 AI 黑鼠和均质机不计入这 28 张。",
+  "render_commit": "d5b35b347f6d419f6f7b695c85ca032c3c22f29f",
+  "validation": [
+    "逐图核对输入来源及输出校验值",
+    "28 张 PNG 的透明度均覆盖 0–255，导出时已检查边距",
+    "逐项核对两个索引中的 ID、路径及哈希",
+    "校验 ZIP 全部条目和 28 个图像文件",
+    "上轮 93 张待选图片原件及哈希均保留"
+  ],
+  "next": [
+    "先读取 main 最新版本与本记录，不要重复执行历史删除。",
+    "按用户给出的编号处理两批待选项。第四阶段为 A–D，第五阶段为 E–G。未明确裁定的图片仍保留。",
+    "继续分批审查其余 Bioicons 与通用图标，保留完整图示。补充写实黑鼠和食品设备工程线稿时，先核实透明 PNG 是否已入库。",
+    "每阶段提供中文摘要、待选预览和可下载交接记录后暂停。"
+  ]
+}
