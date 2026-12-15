@@ -128,6 +128,8 @@ def main():
         assert hashlib.sha256((ROOT/static['audit_file']).read_bytes()).hexdigest()==static['audit_sha256'],'Static SVG audit mismatch'
         assert next(s['commit'] for s in lock['sources'] if s['id']=='bioicons')==static['commit'],'Static allowlist requires re-audit for new upstream commit'
     renders=json.loads((ROOT/'data/ppt-renders.json').read_text()).get('renders',{}) if (ROOT/'data/ppt-renders.json').exists() else {}
+    curation_file = ROOT/'data/curation-phase-05.json'
+    curation = json.loads(curation_file.read_text(encoding='utf-8')) if curation_file.is_file() else {}
     for s in lock['sources']:
         if args.only and s['id'] not in args.only:continue
         sid=s['id']; p=(args.sources/sid).resolve()
@@ -341,6 +343,12 @@ def main():
         for f,cat,sub,lic,author,title,tags,author_url,metadata,details in entries:
             raw=f.read_bytes()
             raw_hash=hashlib.sha256(raw).hexdigest()
+            # A replacement at a reviewed upstream path gets evaluated again.
+            original = f.relative_to(p).as_posix()
+            decision = curation.get(sid, {}).get(original)
+            if decision and decision['sha256'] == raw_hash:
+                excluded.append({'source': sid, 'path': original, 'reason': decision['reason']})
+                continue
             static_approved=sid=='bioicons' and static_hashes.get(f.relative_to(p).as_posix())==raw_hash
             fmt=f.suffix.lower().lstrip('.');pixel_size=None
             try:

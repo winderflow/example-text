@@ -1,12 +1,12 @@
-name: Export reviewed PNG artwork
+name: Verify phase 5 gallery package
 on:
   push:
     branches: [curation/phase-05-render]
-    paths: [scripts/export_phase05.py]
+    paths: [scripts/pack_phase05.py]
 permissions:
   contents: write
 jobs:
-  export:
+  package:
     if: github.repository == 'winderflow/example-text' && github.ref == 'refs/heads/curation/phase-05-render'
     runs-on: ubuntu-24.04
     timeout-minutes: 12
@@ -14,21 +14,23 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-          sparse-checkout: |
-            scripts
-            data
-            assets/biomedical/bioicons
-            assets/ecology/bioicons
-            assets/computing/bioicons
-            assets/chemistry/bioicons
-            illustrations
-      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends inkscape python3-pil
-      - run: /usr/bin/python3 scripts/export_phase05.py
-      - name: Store checked PNGs on this render branch only
+      - name: Verify original files and prepare indexes
+        run: python3 scripts/pack_phase05.py
+      - name: Check catalog, metadata, unit tests, web client and static build
+        run: |
+          python3 scripts/validate.py
+          python3 -m unittest discover -s tests -p 'test_*.py'
+          python3 scripts/collect_web_images.py --self-test
+          node --check app.js
+          python3 scripts/build_site.py
+      - name: Save the reviewed package on this branch only
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -- illustrations/animals/*.png illustrations/equipment/*.png illustrations/exports-phase-05.json
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m '导出并核验 28 张动物及设备配图'
+          git add -u -- assets
+          git add -f -- data/catalog.json.gz data/manifest.csv.gz data/excluded.json data/curation-phase-05.json docs/curation/phase-05-decisions.json docs/curation/phase-05-review.md docs/curation/2026-12-16-phase-05.json downloads/phase-05-png.zip
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m '核验第五阶段素材并打包 PNG 和署名表'
+          echo "PACKAGE_TREE=$(git rev-parse HEAD^{tree})"
+          git ls-tree HEAD -- data/catalog.json.gz data/manifest.csv.gz data/excluded.json data/curation-phase-05.json docs/curation/phase-05-decisions.json docs/curation/phase-05-review.md docs/curation/2026-12-16-phase-05.json downloads/phase-05-png.zip
           gh auth setup-git
           git push origin HEAD:refs/heads/curation/phase-05-render
