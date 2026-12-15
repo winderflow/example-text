@@ -161,3 +161,13 @@ handoff=dict(repository='winderflow/example-text',branch='main',phase=5,date='20
     validation=['逐图核对输入来源及输出校验值','28 张 PNG 的透明度均覆盖 0–255，导出时已检查边距','逐项核对两个索引中的 ID、路径及哈希','校验 ZIP 全部条目和 28 个图像文件','上轮 93 张待选图片原件及哈希均保留'],
     next=['先读取 main 最新版本与本记录，不要重复执行历史删除。','按用户给出的编号处理两批待选项。第四阶段为 A–D，第五阶段为 E–G。未明确裁定的图片仍保留。','继续分批审查其余 Bioicons 与通用图标，保留完整图示。补充写实黑鼠和食品设备工程线稿时，先核实透明 PNG 是否已入库。','每阶段提供中文摘要、待选预览和可下载交接记录后暂停。'])
 dump('docs/curation/2026-12-16-phase-05.json',handoff)
+
+from urllib.parse import unquote
+for doc in ('illustrations/README.md', 'illustrations/animals/README.md', 'illustrations/equipment/README.md', 'docs/curation/phase-05-review.md', 'docs/curation/phase-04-review.md'):
+    md=Path(doc)
+    for dest in re.findall(r'(?:\]\(|(?:src|href)=")([^)"?#]+)',md.read_text()):
+        if '://' not in dest:
+            assert (md.parent/unquote(dest)).exists(), (doc,dest)
+for page in Path('docs').rglob('*.md'):
+    data=page.read_text()
+    assert not any(r['path'] in data or quote(r['path']) in data for r in cut), page
